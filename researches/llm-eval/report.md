@@ -10,7 +10,7 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 
 | # | Repo | Estrellas 30 d | Aceleración rel. | Dependientes | CAF | Último commit | Estrellas | Licencia | Lenguaje |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | `ifixai-ai/iFixAi` | +5,587 | +0.03 (historia parcial) | 0 | 1 | hace 4 días | 47,572 | Apache-2.0 | Python |
+| 1 | `ifixai-ai/iFixAi` | +5,587 | +0.03 (historia parcial) | 0 | 1 | hace 4 días | 47,571 | Apache-2.0 | Python |
 | 2 | `NVIDIA/SkillEvaluator` | +4,177 | +0.94 (historia parcial) | 0 | 2 | hace 1 día | 4,822 | Apache-2.0 | Python |
 | 3 | `vllm-project/vllm` | +1,958 | -0.08 | 46 | 31 | hoy | 98,258 | Apache-2.0 | Python |
 | 4 | `BerriAI/litellm` | +1,875 | -0.09 | 116 | 3 | hoy | 64,530 | otra licencia | Python |
@@ -41,7 +41,7 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 | 29 | `jev-chat/jev-chat-jarvis` | +372 | — (repo nuevo) | sin paquete | 1 | hace 50 días | 8,597 | MIT | Kotlin |
 | 30 | `SigNoz/signoz` | +339 | -0.03 | sin paquete | 9 | hace 1 día | 32,790 | otra licencia | TypeScript |
 | 31 | `vibrantlabsai/ragas` | +321 | -0.07 | 25 | — | hace 21 días | 16,548 | Apache-2.0 | Python |
-| 32 | `kenn-io/agentsview` | +253 | -0.08 (historia parcial) | 0 | — | hoy | 6,617 | MIT | Go |
+| 32 | `kenn-io/agentsview` | +253 | -0.08 (historia parcial) | 0 | — | hoy | 6,618 | MIT | Go |
 | 33 | `modelcontextprotocol/modelcontextprotocol` | +246 | -0.05 | sin paquete | — | hace 2 días | 9,845 | otra licencia | TypeScript |
 | 34 | `UKGovernmentBEIS/inspect_ai` | +244 | +0.23 | 0 | — | hoy | 3,425 | MIT | Python |
 | 35 | `Valen-Team/Roller` | +222 | +0.62 (historia parcial) | 0 | — | hace 4 días | 231 | Apache-2.0 | Python |
@@ -77,7 +77,7 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 | 65 | `onlyreadai/onlyread` | +92 | — (repo nuevo) | sin paquete | — | hace 2 días | 104 | AGPL-3.0 | TypeScript |
 | 66 | `Agenta-AI/agenta` | +87 | -0.06 | 0 | — | hoy | 4,964 | otra licencia | TypeScript |
 | 67 | `agentscope-ai/OpenJudge` | +85 | -0.01 | 0 | — | hace 1 día | 1,139 | Apache-2.0 | Python |
-| 68 | `lmnr-ai/lmnr` | +80 | -0.03 | 0 | — | hace 8 días | 3,553 | Apache-2.0 | TypeScript |
+| 68 | `lmnr-ai/lmnr` | +80 | -0.03 | 0 | — | hace 8 días | 3,554 | Apache-2.0 | TypeScript |
 | 69 | `OmniJev/OneJev` | +77 | — (repo nuevo) | sin paquete | — | hoy | 308 | Apache-2.0 | Python |
 | 70 | `ktwu01/benchmark-radar` | +76 | -0.06 (historia parcial) | sin paquete | — | hoy | 429 | MIT | Python |
 | 71 | `MassLab-SII/Harness2` | +75 | — (repo nuevo) | sin paquete | — | hace 5 días | 75 | Apache-2.0 | Python |
@@ -492,7 +492,9 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 - Edad: 3.6 años · repos dependientes: 0
 
 ### `Phocinae/Phocinae-Largha-150M-v1`
-- Ficha: pendiente
+- **Qué es:** Phocinae-Largha-150M-v1 es un modelo de decisión tipificado bilingüe de 144.3 M de parámetros (mmBERT‑small), que dado un estado y preguntas tipificadas (sí/no, opción única, puntuación 2‑10) devuelve respuestas calibradas con confianza en una sola pasada y sin generar tokens.
+- **Para qué sirve:** Aprobación y rechazo automático de solicitudes o eventos (e.g., facturas, acciones de sistemas).; Selección de herramientas o acciones dentro de un conjunto finito de opciones.; Valoración de criterios cuantitativos, como puntuaciones de candidatos o riesgos.; Filtrado y validación de salidas de otros sistemas antes de su uso.; Reducción de costes de inferencia al ejecutar decisiones localmente sin tokens de API.; Implementación de guardrails de seguridad en pipelines de IA con decisiones determinísticas.
+- **Categoría (según el README):** app
 - Requisitos: —
 - Edad: 58 días · repos dependientes: —
 
@@ -512,4 +514,4 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 
 ## Consumo de API
 
-core: 569, ecosystems: 289, graphql: 8, search: 4
+core: 32, graphql: 8, search: 4
