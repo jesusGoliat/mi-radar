@@ -40,10 +40,10 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 | 28 | `comet-ml/opik` | +396 | -0.05 | 0 | 6 | hace 1 día | 23,573 | Apache-2.0 | Java |
 | 29 | `Phocinae/Phocinae-Largha-150M-v1` | +385 | — (repo nuevo) | sin paquete | 1 | hace 46 días | 916 | Apache-2.0 | Python |
 | 30 | `jev-chat/jev-chat-jarvis` | +372 | — (repo nuevo) | sin paquete | 1 | hace 50 días | 8,597 | MIT | Kotlin |
-| 31 | `SigNoz/signoz` | +339 | -0.03 | sin paquete | — | hace 1 día | 32,790 | otra licencia | TypeScript |
+| 31 | `SigNoz/signoz` | +339 | -0.03 | sin paquete | — | hace 1 día | 32,789 | otra licencia | TypeScript |
 | 32 | `vibrantlabsai/ragas` | +321 | -0.07 | 25 | — | hace 21 días | 16,548 | Apache-2.0 | Python |
 | 33 | `ShenSeanChen/waku-agent` | +266 | -0.11 (historia parcial) | 0 | — | hace 1 día | 2,395 | MIT | Python |
-| 34 | `kenn-io/agentsview` | +253 | -0.08 (historia parcial) | 0 | — | hoy | 6,618 | MIT | Go |
+| 34 | `kenn-io/agentsview` | +253 | -0.08 (historia parcial) | 0 | — | hoy | 6,619 | MIT | Go |
 | 35 | `modelcontextprotocol/modelcontextprotocol` | +246 | -0.05 | sin paquete | — | hace 2 días | 9,845 | otra licencia | TypeScript |
 | 36 | `UKGovernmentBEIS/inspect_ai` | +244 | +0.23 | 0 | — | hoy | 3,431 | MIT | Python |
 | 37 | `Valen-Team/Roller` | +222 | +0.62 (historia parcial) | 0 | — | hace 4 días | 232 | Apache-2.0 | Python |
@@ -100,7 +100,7 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 | 88 | `jarrodwatts/jev-trader` | +63 | — (repo nuevo) | sin paquete | — | hace 53 días | 3,166 | MIT | TypeScript |
 | 89 | `Valen-Team/Valen` | +62 | — (repo nuevo) | sin paquete | — | hace 5 días | 960 | Apache-2.0 | Python |
 | 90 | `confident-ai/deepteam` | +61 | -0.08 | 0 | — | hace 10 días | 3,137 | Apache-2.0 | Python |
-| 91 | `langwatch/langwatch` | +61 | -0.05 | 0 | — | hoy | 5,065 | Apache-2.0 | TypeScript |
+| 91 | `langwatch/langwatch` | +61 | -0.05 | 0 | — | hoy | 5,066 | Apache-2.0 | TypeScript |
 | 92 | `Giskard-AI/giskard-oss` | +60 | -0.04 | sin paquete | — | hace 5 días | 5,991 | Apache-2.0 | Python |
 | 93 | `srpadmanabhuni/agentest` | +58 | — (repo nuevo) | 0 | — | hoy | 60 | Apache-2.0 | Python |
 | 94 | `grafana/tempo` | +55 | -0.05 | 18 | — | hace 1 día | 5,611 | AGPL-3.0 | Go |
@@ -539,4 +539,4 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 
 ## Consumo de API
 
-core: 70, ecosystems: 25, graphql: 9, search: 5
+core: 32, graphql: 9, search: 5
