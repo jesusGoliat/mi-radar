@@ -1,0 +1,156 @@
+# Radar · actualización semanal (sección 11.4 del diseño).
+# - El único job con secrets (collect) no puede escribir.
+# - El job que escribe (commit) no tiene secrets y valida todo lo que recibe.
+# - Actions fijadas por SHA; el paquete radar fijado por SHA.
+name: radar-update
+
+on:
+  schedule:
+    - cron: "17 6 * * 1" # lunes 06:17 UTC
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: radar-update
+  cancel-in-progress: false
+
+env:
+  RADAR_REPO: jesusGoliat/radar
+  RADAR_SHA: 493e4064603d1b0f9ee14a8f37fae1ae30fd7b0c
+  PYTHON_VERSION: "3.12"
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    steps:
+      - name: Configuración (main)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Datos anteriores (rama data)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: data
+          path: data
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: Instalar radar fijado por SHA
+        run: python -m pip install --quiet "radar @ git+https://github.com/${RADAR_REPO}@${RADAR_SHA}"
+      - name: Medir investigaciones
+        env:
+          # PAT de solo lectura si existe; si no, el token del job (contents: read).
+          GITHUB_TOKEN: ${{ secrets.RADAR_GH_READONLY || github.token }}
+          OLLAMA_TOKEN: ${{ secrets.OLLAMA_API_KEY }}
+        run: |
+          set -euo pipefail
+          for cfg in researches/*/config.yml; do
+            slug="$(basename "$(dirname "$cfg")")"
+            if [[ ! "$slug" =~ ^[a-z0-9-]{1,50}$ ]]; then echo "slug inválido, se omite"; continue; fi
+            radar update "$slug" --config "$cfg" --data-dir data
+          done
+          rm -rf data/.git
+      - name: Subir resultado como artefacto
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: radar-data
+          path: data/
+          retention-days: 7
+          if-no-files-found: error
+
+  commit:
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: Rama data
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: data
+          path: data
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: radar-data
+          path: artifact
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: Instalar radar fijado por SHA
+        run: python -m pip install --quiet "radar @ git+https://github.com/${RADAR_REPO}@${RADAR_SHA}"
+      - name: Validar y copiar
+        run: radar commit-artifact artifact data
+      - name: Commit a la rama data
+        working-directory: data
+        run: |
+          set -euo pipefail
+          git config user.name "radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "sin cambios"; exit 0; fi
+          git commit -q -m "datos: medición $(date -u +%G-W%V)"
+          git push -q origin HEAD:data
+
+  deploy:
+    needs: commit
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: data
+          path: data
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: Instalar radar fijado por SHA
+        run: python -m pip install --quiet "radar @ git+https://github.com/${RADAR_REPO}@${RADAR_SHA}"
+      - name: Generar dashboard y feed
+        env:
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+        run: radar site --data-dir data --out _site --site-url "$SITE_URL"
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  notify:
+    needs: commit
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: data
+          path: data
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: Instalar radar fijado por SHA
+        run: python -m pip install --quiet "radar @ git+https://github.com/${RADAR_REPO}@${RADAR_SHA}"
+      - name: Issue semanal
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          REPO: ${{ github.repository }}
+        run: radar notify --data-dir data --repo "$REPO" --site-url "$SITE_URL"
