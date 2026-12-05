@@ -26,14 +26,14 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 | 14 | `OmniJev/Flide` | +571 | — (repo nuevo) | 0 | 1 | hace 1 día | 595 | Apache-2.0 | Python |
 | 15 | `jackson-cmd/risk-aware-trading-agents` | +534 | — (repo nuevo) | 0 | 1 | hace 1 día | 534 | MIT | Python |
 | 16 | `pydantic/pydantic-ai` | +532 | -0.05 | 0 | 3 | hoy | 21,549 | MIT | Python |
-| 17 | `microsoft/PyRIT` | +531 | +0.57 | sin paquete | 6 | hoy | 5,283 | MIT | Python |
+| 17 | `microsoft/PyRIT` | +531 | +0.57 | sin paquete | 6 | hoy | 5,284 | MIT | Python |
 | 18 | `Tencent/AI-Infra-Guard` | +496 | +0.15 | 0 | 4 | hace 2 días | 7,890 | Apache-2.0 | Python |
 | 19 | `google/adk-python` | +481 | -0.08 | 0 | 5 | hace 1 día | 22,562 | Apache-2.0 | Python |
 | 20 | `data-privacy-stack/presidio` | +472 | +0.06 | 42 | 3 | hace 7 días | 12,205 | MIT | Python |
 | 21 | `ccusage/ccusage` | +466 | -0.17 | 0 | 1 | hoy | 19,748 | MIT | Rust |
 | 22 | `stanfordnlp/dspy` | +462 | -0.09 | 0 | 5 | hace 2 días | 39,384 | MIT | Python |
 | 23 | `zaxiu88888/issue-rag` | +450 | — (repo nuevo) | sin paquete | 1 | hace 31 días | 507 | MIT | Python |
-| 24 | `NVIDIA/garak` | +444 | +0.14 | 1 | 2 | hace 1 día | 10,321 | Apache-2.0 | Python |
+| 24 | `NVIDIA/garak` | +444 | +0.14 | 1 | 2 | hace 1 día | 10,322 | Apache-2.0 | Python |
 | 25 | `mlflow/mlflow` | +431 | -0.05 | 360 | 6 | hoy | 29,097 | Apache-2.0 | Python |
 | 26 | `jaredpalmer/kev` | +428 | — (repo nuevo) | sin paquete | 1 | hace 2 días | 10,241 | Apache-2.0 | Python |
 | 27 | `Arize-ai/phoenix` | +403 | +0.03 | 6 | 2 | hoy | 12,551 | otra licencia | Python |
@@ -62,7 +62,7 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 | 50 | `NVIDIA/auto-ontology-eval` | +142 | +0.57 (historia parcial) | sin paquete | — | hace 2 días | 226 | Apache-2.0 | Python |
 | 51 | `Kong/kong` | +132 | -0.12 | sin paquete | — | hace 12 días | 44,451 | Apache-2.0 | Lua |
 | 52 | `modelscope/evalscope` | +129 | -0.02 | 0 | — | hace 1 día | 3,775 | Apache-2.0 | Python |
-| 53 | `jaegertracing/jaeger` | +128 | -0.00 | 597 | — | hoy | 23,486 | Apache-2.0 | Go |
+| 53 | `jaegertracing/jaeger` | +128 | -0.00 | 597 | — | hoy | 23,487 | Apache-2.0 | Go |
 | 54 | `OS-Copilot/OS-Omni` | +128 | +1.54 (historia parcial) | sin paquete | — | hace 7 días | 130 | Apache-2.0 | Python |
 | 55 | `urchade/GLiNER` | +120 | +0.02 | 3 | — | hace 24 días | 4,336 | Apache-2.0 | Python |
 | 56 | `mll-lab-nu/embodied-first-exam` | +118 | — (repo nuevo) | 0 | — | hoy | 353 | MIT | Python |
