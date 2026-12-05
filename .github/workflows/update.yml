@@ -17,7 +17,7 @@ concurrency:
 
 env:
   RADAR_REPO: jesusGoliat/radar
-  RADAR_SHA: 83b7f0703d838d015381e0e3f983289ab3074845
+  RADAR_SHA: e73d3d35081ceaf90761537ccd2eff4044ad5958
   PYTHON_VERSION: "3.12"
 
 jobs:
