@@ -54,7 +54,8 @@ jobs:
             if [[ ! "$slug" =~ ^[a-z0-9-]{1,50}$ ]]; then echo "slug inválido, se omite"; continue; fi
             radar update "$slug" --config "$cfg" --data-dir data
           done
-          rm -rf data/.git
+          # Solo se sube lo que produce radar; commit lo valida contra una lista de rutas permitidas.
+          rm -rf data/.git data/README.md
       - name: Subir resultado como artefacto
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
