@@ -10,320 +10,320 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 
 | # | Repo | Estrellas 30 d | Aceleración rel. | Dependientes | CAF | Último commit | Estrellas | Licencia | Lenguaje |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | `ifixai-ai/iFixAi` | +5,587 | +0.03 (historia parcial) | 0 | 1 | hace 4 días | 47,568 | Apache-2.0 | Python |
-| 2 | `NVIDIA/SkillEvaluator` | +4,177 | +0.94 (historia parcial) | 0 | 2 | hace 1 día | 4,827 | Apache-2.0 | Python |
-| 3 | `vllm-project/vllm` | +1,958 | -0.08 | 46 | 31 | hoy | 98,271 | Apache-2.0 | Python |
-| 4 | `BerriAI/litellm` | +1,875 | -0.09 | 116 | 3 | hoy | 64,548 | otra licencia | Python |
-| 5 | `langfuse/langfuse` | +1,220 | -0.06 | sin paquete | 5 | hace 1 día | 38,245 | otra licencia | TypeScript |
-| 6 | `promptfoo/promptfoo` | +1,202 | -0.14 | 0 | 2 | hoy | 28,038 | MIT | TypeScript |
-| 7 | `harbor-framework/harbor` | +945 | +0.24 | 0 | 4 | hoy | 7,767 | Apache-2.0 | Python |
-| 8 | `maximhq/bifrost` | +861 | +0.05 | 0 | 2 | hoy | 10,224 | Apache-2.0 | Go |
-| 9 | `browser-use/jev-ultrafast` | +736 | — (repo nuevo) | sin paquete | 1 | hace 5 días | 24,868 | MIT | Python |
-| 10 | `OpenByteInc/QuantDinger` | +721 | -0.13 (historia parcial) | sin paquete | 2 | hace 1 día | 14,227 | Apache-2.0 | Python |
-| 11 | `agentgateway/agentgateway` | +712 | +0.25 | 0 | 3 | hoy | 6,667 | Apache-2.0 | Rust |
-| 12 | `openai/openai-agents-python` | +619 | -0.20 | 0 | 3 | hoy | 31,062 | MIT | Python |
-| 13 | `confident-ai/deepeval` | +606 | +0.01 | 7 | 2 | hace 1 día | 19,911 | Apache-2.0 | Python |
-| 14 | `OmniJev/Flide` | +571 | — (repo nuevo) | 0 | 1 | hace 1 día | 595 | Apache-2.0 | Python |
-| 15 | `jackson-cmd/risk-aware-trading-agents` | +534 | — (repo nuevo) | 0 | 1 | hace 1 día | 534 | MIT | Python |
-| 16 | `pydantic/pydantic-ai` | +532 | -0.05 | 0 | 3 | hoy | 21,549 | MIT | Python |
-| 17 | `microsoft/PyRIT` | +531 | +0.57 | sin paquete | 6 | hoy | 5,284 | MIT | Python |
-| 18 | `Tencent/AI-Infra-Guard` | +496 | +0.15 | 0 | 4 | hace 2 días | 7,890 | Apache-2.0 | Python |
-| 19 | `google/adk-python` | +481 | -0.08 | 0 | 5 | hace 1 día | 22,562 | Apache-2.0 | Python |
-| 20 | `data-privacy-stack/presidio` | +472 | +0.06 | 42 | 3 | hace 7 días | 12,205 | MIT | Python |
-| 21 | `ccusage/ccusage` | +466 | -0.17 | 0 | 1 | hoy | 19,748 | MIT | Rust |
-| 22 | `stanfordnlp/dspy` | +462 | -0.09 | 0 | 5 | hace 2 días | 39,384 | MIT | Python |
-| 23 | `zaxiu88888/issue-rag` | +450 | — (repo nuevo) | sin paquete | 1 | hace 31 días | 507 | MIT | Python |
-| 24 | `NVIDIA/garak` | +444 | +0.14 | 1 | 2 | hace 1 día | 10,322 | Apache-2.0 | Python |
-| 25 | `mlflow/mlflow` | +431 | -0.05 | 360 | 6 | hoy | 29,097 | Apache-2.0 | Python |
-| 26 | `jaredpalmer/kev` | +428 | — (repo nuevo) | sin paquete | 1 | hace 2 días | 10,241 | Apache-2.0 | Python |
-| 27 | `Arize-ai/phoenix` | +403 | +0.03 | 6 | 2 | hoy | 12,551 | otra licencia | Python |
-| 28 | `comet-ml/opik` | +396 | -0.05 | 0 | 6 | hace 1 día | 23,573 | Apache-2.0 | Java |
-| 29 | `Phocinae/Phocinae-Largha-150M-v1` | +385 | — (repo nuevo) | sin paquete | 1 | hace 46 días | 916 | Apache-2.0 | Python |
-| 30 | `jev-chat/jev-chat-jarvis` | +372 | — (repo nuevo) | sin paquete | 1 | hace 50 días | 8,598 | MIT | Kotlin |
-| 31 | `SigNoz/signoz` | +339 | -0.03 | sin paquete | — | hace 1 día | 32,789 | otra licencia | TypeScript |
-| 32 | `vibrantlabsai/ragas` | +321 | -0.07 | 25 | — | hace 21 días | 16,548 | Apache-2.0 | Python |
-| 33 | `ShenSeanChen/waku-agent` | +266 | -0.11 (historia parcial) | 0 | — | hace 1 día | 2,395 | MIT | Python |
-| 34 | `kenn-io/agentsview` | +253 | -0.08 (historia parcial) | 0 | — | hoy | 6,620 | MIT | Go |
-| 35 | `modelcontextprotocol/modelcontextprotocol` | +246 | -0.05 | sin paquete | — | hace 2 días | 9,845 | otra licencia | TypeScript |
-| 36 | `UKGovernmentBEIS/inspect_ai` | +244 | +0.23 | 0 | — | hoy | 3,431 | MIT | Python |
-| 37 | `Valen-Team/Roller` | +222 | +0.62 (historia parcial) | 0 | — | hace 4 días | 232 | Apache-2.0 | Python |
-| 38 | `NVIDIA-NeMo/Guardrails` | +217 | +0.06 | 0 | — | hace 4 días | 7,644 | otra licencia | Python |
-| 39 | `TIGER-AI-Lab/ClawBench` | +207 | +0.04 (historia parcial) | sin paquete | — | hace 2 días | 1,416 | Apache-2.0 | Python |
-| 40 | `modelcontextprotocol/inspector` | +204 | -0.13 | 0 | — | hoy | 11,429 | otra licencia | TypeScript |
-| 41 | `IBM/mcp-context-forge` | +195 | +0.06 | 0 | — | hace 1 día | 4,949 | Apache-2.0 | Python |
-| 42 | `awslabs/uaef` | +193 | — (repo nuevo) | sin paquete | — | hace 14 días | 201 | Apache-2.0 | Python |
-| 43 | `openlit/openlit` | +192 | +0.34 | 0 | — | hace 1 día | 3,135 | Apache-2.0 | TypeScript |
-| 44 | `eladlaor/hallucinations-math-lab` | +181 | — (repo nuevo) | sin paquete | — | hace 1 día | 180 | MIT | Python |
-| 45 | `thetahealth/mirobody-eval` | +179 | +0.65 (historia parcial) | sin paquete | — | hace 10 días | 478 | MIT | Python |
-| 46 | `tamaratran/fast-jev-compaction` | +175 | — (repo nuevo) | sin paquete | — | hace 2 meses | 8,045 | MIT | TypeScript |
-| 47 | `sierra-research/tau2-bench` | +174 | +0.07 | sin paquete | — | hace 1 día | 2,576 | MIT | Python |
-| 48 | `IBM/AssetOpsBench` | +170 | -0.05 | sin paquete | — | hace 5 días | 2,570 | Apache-2.0 | Python |
-| 49 | `harveyai/harvey-labs` | +159 | -0.03 (historia parcial) | sin paquete | — | hace 1 día | 1,722 | MIT | Python |
-| 50 | `NVIDIA/auto-ontology-eval` | +142 | +0.57 (historia parcial) | sin paquete | — | hace 2 días | 226 | Apache-2.0 | Python |
-| 51 | `Kong/kong` | +132 | -0.12 | sin paquete | — | hace 12 días | 44,451 | Apache-2.0 | Lua |
-| 52 | `modelscope/evalscope` | +129 | -0.02 | 0 | — | hace 1 día | 3,775 | Apache-2.0 | Python |
-| 53 | `jaegertracing/jaeger` | +128 | -0.00 | 597 | — | hoy | 23,487 | Apache-2.0 | Go |
-| 54 | `OS-Copilot/OS-Omni` | +128 | +1.54 (historia parcial) | sin paquete | — | hace 7 días | 130 | Apache-2.0 | Python |
-| 55 | `urchade/GLiNER` | +120 | +0.02 | 3 | — | hace 24 días | 4,336 | Apache-2.0 | Python |
-| 56 | `mll-lab-nu/embodied-first-exam` | +118 | — (repo nuevo) | 0 | — | hoy | 353 | MIT | Python |
-| 57 | `Q00/ouroboros` | +116 | -0.30 (historia parcial) | 0 | — | hace 5 días | 6,410 | MIT | Python |
-| 58 | `NVIDIA/AutoFA` | +113 | — (repo nuevo) | 0 | — | hace 1 día | 113 | otra licencia | Python |
-| 59 | `open-telemetry/opentelemetry-collector` | +111 | -0.03 | 1,961 | — | hace 1 día | 7,833 | Apache-2.0 | Go |
-| 60 | `modelcontextprotocol/registry` | +109 | -0.09 | 0 | — | hace 4 días | 7,538 | otra licencia | Go |
-| 61 | `snyk/agent-scan` | +106 | -0.14 | sin paquete | — | hace 1 día | 3,314 | Apache-2.0 | Python |
-| 62 | `Minglink/dsh-workflows` | +102 | — (repo nuevo) | sin paquete | — | hace 7 días | 325 | MIT | Python |
-| 63 | `mizorewww/laya-mlx` | +100 | — (repo nuevo) | 0 | — | hace 2 días | 7,142 | Apache-2.0 | Python |
-| 64 | `wzxsdf/DeepRAG` | +99 | +0.79 (historia parcial) | sin paquete | — | hoy | 100 | MIT | Python |
-| 65 | `thetahealth/mirobody-env` | +96 | — (repo nuevo) | 0 | — | hace 9 días | 275 | MIT | Python |
-| 66 | `truera/trulens` | +95 | +0.11 | 8 | — | hace 1 día | 3,716 | MIT | Python |
-| 67 | `AetherLabsAI/RobotAgentBench` | +94 | — (repo nuevo) | sin paquete | — | hace 30 días | 254 | Apache-2.0 | Python |
-| 68 | `TheoLeeCJ/SemIf-OpenJev` | +93 | — (repo nuevo) | sin paquete | — | hace 2 meses | 5,003 | MIT | Python |
-| 69 | `onlyreadai/onlyread` | +92 | — (repo nuevo) | sin paquete | — | hace 2 días | 104 | AGPL-3.0 | TypeScript |
-| 70 | `Agenta-AI/agenta` | +87 | -0.06 | 0 | — | hoy | 4,965 | otra licencia | TypeScript |
-| 71 | `agentscope-ai/OpenJudge` | +85 | -0.01 | 0 | — | hace 1 día | 1,139 | Apache-2.0 | Python |
-| 72 | `lmnr-ai/lmnr` | +80 | -0.03 | 0 | — | hace 8 días | 3,554 | Apache-2.0 | TypeScript |
-| 73 | `OmniJev/OneJev` | +77 | — (repo nuevo) | sin paquete | — | hoy | 308 | Apache-2.0 | Python |
-| 74 | `ktwu01/benchmark-radar` | +76 | -0.06 (historia parcial) | sin paquete | — | hoy | 429 | MIT | Python |
-| 75 | `MassLab-SII/Harness2` | +75 | — (repo nuevo) | sin paquete | — | hace 5 días | 81 | Apache-2.0 | Python |
-| 76 | `typesafe-ai/skills` | +75 | -0.23 (historia parcial) | sin paquete | — | hace 43 días | 2,939 | MIT | — |
-| 77 | `future-agi/future-agi` | +74 | -0.27 (historia parcial) | sin paquete | — | hoy | 2,315 | Apache-2.0 | Python |
-| 78 | `NVIDIA-NeMo/Gym` | +70 | -0.17 | 0 | — | hoy | 1,390 | Apache-2.0 | Python |
-| 79 | `evidentlyai/evidently` | +69 | -0.12 | 8 | — | hace 2 meses | 8,099 | Apache-2.0 | Jupyter Notebook |
-| 80 | `feder-cr/jev` | +69 | +0.34 | sin paquete | — | hace 48 días | 952 | MIT | C++ |
-| 81 | `hustcsking/ibbd-benchmark` | +69 | — (repo nuevo) | sin paquete | — | hace 11 días | 69 | MIT | Python |
-| 82 | `realZachi/pg-jev` | +67 | — (repo nuevo) | sin paquete | — | hace 2 meses | 1,328 | otra licencia | Shell |
-| 83 | `i3T4AN/KADATH` | +66 | -0.01 (historia parcial) | sin paquete | — | hace 42 días | 272 | Apache-2.0 | Python |
-| 84 | `Danielxu0208/rsi_eval` | +65 | — (repo nuevo) | sin paquete | — | hace 36 días | 470 | Apache-2.0 | Python |
-| 85 | `google-research/x-as-policies` | +64 | — (repo nuevo) | sin paquete | — | hoy | 65 | Apache-2.0 | Python |
-| 86 | `open-telemetry/semantic-conventions-genai` | +64 | -0.03 (historia parcial) | sin paquete | — | hace 1 día | 584 | Apache-2.0 | Python |
-| 87 | `dottxt-ai/outlines` | +63 | -0.09 | 17 | — | hace 10 días | 16,036 | Apache-2.0 | Python |
-| 88 | `jarrodwatts/jev-trader` | +63 | — (repo nuevo) | sin paquete | — | hace 53 días | 3,166 | MIT | TypeScript |
-| 89 | `Valen-Team/Valen` | +62 | — (repo nuevo) | sin paquete | — | hace 5 días | 960 | Apache-2.0 | Python |
-| 90 | `confident-ai/deepteam` | +61 | -0.08 | 0 | — | hace 10 días | 3,137 | Apache-2.0 | Python |
-| 91 | `langwatch/langwatch` | +61 | -0.05 | 0 | — | hoy | 5,066 | Apache-2.0 | TypeScript |
-| 92 | `Giskard-AI/giskard-oss` | +60 | -0.04 | sin paquete | — | hace 5 días | 5,991 | Apache-2.0 | Python |
-| 93 | `srpadmanabhuni/agentest` | +58 | — (repo nuevo) | 0 | — | hoy | 60 | Apache-2.0 | Python |
-| 94 | `grafana/tempo` | +55 | -0.05 | 18 | — | hace 1 día | 5,611 | AGPL-3.0 | Go |
-| 95 | `dwarkeshsp/clocktower` | +55 | — (repo nuevo) | sin paquete | — | hace 17 días | 66 | otra licencia | Python |
-| 96 | `traceloop/openllmetry` | +54 | -0.12 | 4 | — | hace 4 días | 7,568 | Apache-2.0 | Python |
-| 97 | `overmind-core/overmind` | +54 | -0.01 (historia parcial) | 0 | — | hoy | 803 | AGPL-3.0 | Python |
-| 98 | `qybaihe/mu` | +53 | — (repo nuevo) | 0 | — | hace 2 días | 628 | MIT | TypeScript |
-| 99 | `stacklok/toolhive` | +51 | -0.07 | 0 | — | hoy | 2,370 | Apache-2.0 | Go |
-| 100 | `Nova-Silicon/AnalogLayoutWorld` | +51 | — (repo nuevo) | sin paquete | — | hace 4 días | 51 | Apache-2.0 | Python |
-| 101 | `scaleapi/agentenv-framework` | +50 | — (repo nuevo) | 0 | — | hoy | 463 | Apache-2.0 | Python |
-| 102 | `robocurve/inspect-robots` | +49 | -0.17 (historia parcial) | 0 | — | hace 31 días | 792 | MIT | Python |
-| 103 | `HuangShengZeBlueSky/HookEvo` | +49 | — (repo nuevo) | sin paquete | — | hace 11 días | 78 | MIT | Python |
-| 104 | `sunyasheng/JevGPT` | +49 | — (repo nuevo) | sin paquete | — | hace 27 días | 64 | Apache-2.0 | TypeScript |
-| 105 | `Arize-ai/openinference` | +48 | +0.02 | 12 | — | hace 2 días | 1,353 | Apache-2.0 | Python |
-| 106 | `Raj-glitch-max/kubernetes-llm-incident-response-benchmark` | +47 | +0.41 (historia parcial) | sin paquete | — | hace 37 días | 172 | MIT | Python |
-| 107 | `scaleapi/rsi-benchmark` | +46 | +0.06 (historia parcial) | sin paquete | — | hace 4 días | 159 | MIT | Python |
-| 108 | `Zihao-Wu06/distillops` | +46 | — (repo nuevo) | sin paquete | — | hace 31 días | 72 | MIT | Python |
-| 109 | `pydantic/logfire` | +45 | -0.13 | 1 | — | hoy | 4,578 | MIT | Python |
-| 110 | `meta-llama/PurpleLlama` | +45 | -0.03 | 0 | — | hace 1 día | 4,503 | otra licencia | Python |
-| 111 | `mcpjungle/MCPJungle` | +42 | -0.06 | 0 | — | hace 6 días | 1,647 | MPL-2.0 | Go |
-| 112 | `run-llama/ParseBench` | +40 | -0.28 (historia parcial) | 0 | — | hace 1 día | 666 | Apache-2.0 | Python |
-| 113 | `docker/mcp-gateway` | +39 | -0.13 | 0 | — | hace 16 días | 1,663 | MIT | Go |
-| 114 | `UKGovernmentBEIS/inspect_evals` | +39 | +0.01 | 0 | — | hace 4 días | 771 | MIT | Python |
-| 115 | `apolinario/decision-index` | +39 | — (repo nuevo) | sin paquete | — | hace 46 días | 127 | MIT | Python |
-| 116 | `TianyuCodings/NanoJev` | +39 | — (repo nuevo) | sin paquete | — | hace 50 días | 2,608 | MIT | Python |
-| 117 | `awlevin/typesafe-computer-use` | +38 | — (repo nuevo) | sin paquete | — | hace 2 meses | 1,318 | MIT | Python |
-| 118 | `EvolvingLMMs-Lab/lmms-eval` | +37 | -0.27 | 0 | — | hace 4 días | 4,518 | otra licencia | Python |
-| 119 | `MCG-NJU/VideoJev` | +35 | — (repo nuevo) | sin paquete | — | hace 48 días | 328 | Apache-2.0 | Python |
-| 120 | `chunxiaoxx/nautilus-compass` | +34 | -0.14 (historia parcial) | 0 | — | hoy | 1,152 | otra licencia | Python |
-| 121 | `jolie-z/jobhunter-ai` | +34 | — (repo nuevo) | sin paquete | — | hace 27 días | 56 | AGPL-3.0 | Python |
-| 122 | `oumi-ai/oumi` | +33 | -0.27 | 0 | — | hoy | 9,440 | Apache-2.0 | Python |
-| 123 | `cisco-ai-defense/mcp-scanner` | +32 | -0.11 | 0 | — | hoy | 1,136 | Apache-2.0 | Python |
-| 124 | `fstandhartinger/jevbench` | +31 | — (repo nuevo) | sin paquete | — | hace 51 días | 361 | MIT | Python |
-| 125 | `Mapika/decider` | +30 | — (repo nuevo) | 0 | — | hace 46 días | 1,038 | Apache-2.0 | Python |
-| 126 | `keyuchen21/agentic-engineering-handbook` | +30 | -0.18 (historia parcial) | sin paquete | — | hace 6 días | 610 | MIT | Python |
-| 127 | `langwatch/scenario` | +29 | -0.07 | 0 | — | hoy | 1,044 | Apache-2.0 | TypeScript |
-| 128 | `Sahir619/fable-method` | +29 | -0.23 (historia parcial) | sin paquete | — | hace 2 meses | 2,331 | MIT | Python |
-| 129 | `socai-io/jev-social` | +28 | — (repo nuevo) | sin paquete | — | hace 27 días | 228 | MIT | JavaScript |
-| 130 | `msoedov/agentic_security` | +27 | -0.06 | 0 | — | hace 3 días | 2,063 | Apache-2.0 | Python |
-| 131 | `Purewhiter/mobilegym` | +26 | -0.35 (historia parcial) | sin paquete | — | hace 57 días | 879 | Apache-2.0 | Python |
-| 132 | `open-telemetry/semantic-conventions` | +23 | +0.06 | sin paquete | — | hace 1 día | 704 | Apache-2.0 | Jinja |
-| 133 | `roy-tong/Verovo` | +22 | -0.16 (historia parcial) | 0 | — | hoy | 242 | MIT | Python |
-| 134 | `featherless-ai/simple-jev` | +22 | — (repo nuevo) | sin paquete | — | hace 24 días | 661 | Apache-2.0 | Python |
-| 135 | `Rizzo-AI-Academy/rizzo-flow` | +22 | — (repo nuevo) | sin paquete | — | hace 2 meses | 976 | Apache-2.0 | Python |
-| 136 | `strands-agents/evals` | +22 | +0.07 | sin paquete | — | hace 1 día | 273 | Apache-2.0 | Python |
-| 137 | `braintrustdata/autoevals` | +21 | -0.07 | 3 | — | hoy | 1,094 | MIT | Python |
-| 138 | `tobilg/ai-observer` | +21 | -0.17 (historia parcial) | 0 | — | hace 14 días | 302 | MIT | Go |
-| 139 | `langchain-ai/openevals` | +20 | -0.14 | 0 | — | hace 2 días | 1,263 | MIT | Python |
-| 140 | `METR/hawk` | +20 | +0.13 (historia parcial) | 0 | — | hoy | 124 | MIT | Python |
-| 141 | `shitianfang/jev-use` | +20 | — (repo nuevo) | 0 | — | hace 2 meses | 87 | MIT | JavaScript |
-| 142 | `supercorp-ai/supercov` | +20 | -0.15 (historia parcial) | 0 | — | hoy | 178 | MIT | Rust |
-| 143 | `vals-ai/valkyrie` | +19 | +0.68 | 0 | — | hace 3 días | 79 | AGPL-3.0 | Python |
-| 144 | `ChenJiangxi/BaziQA` | +19 | +0.36 (historia parcial) | sin paquete | — | hace 44 días | 90 | otra licencia | Python |
-| 145 | `droidrun/mobile-jev` | +19 | — (repo nuevo) | sin paquete | — | hace 2 meses | 480 | MIT | JavaScript |
-| 146 | `milind-soni/tiptour-macos` | +18 | -0.30 (historia parcial) | sin paquete | — | hace 51 días | 710 | otra licencia | Swift |
-| 147 | `hud-evals/hud-python` | +17 | +0.17 | 0 | — | hoy | 339 | MIT | Python |
-| 148 | `Yinsongxu/LLM2Jev` | +17 | — (repo nuevo) | sin paquete | — | hace 50 días | 495 | Apache-2.0 | Python |
-| 149 | `modelcontextprotocol/conformance` | +16 | +0.21 | 0 | — | hace 25 días | 155 | otra licencia | TypeScript |
-| 150 | `githubnext/localjev` | +16 | — (repo nuevo) | sin paquete | — | hace 2 meses | 850 | MIT | TypeScript |
-| 151 | `Knowledgator/GLiClass` | +15 | +0.05 | 0 | — | hace 35 días | 594 | Apache-2.0 | Python |
-| 152 | `samuelfaj/distill` | +15 | -0.35 (historia parcial) | 0 | — | hoy | 785 | Apache-2.0 | Rust |
-| 153 | `microsoft/SkillLens` | +15 | -0.20 (historia parcial) | sin paquete | — | hace 3 días | 200 | MIT | Python |
-| 154 | `openlayer-ai/jevals` | +15 | — (repo nuevo) | sin paquete | — | hace 28 días | 126 | MIT | Python |
-| 155 | `rokbenko/roboglot` | +15 | -0.21 (historia parcial) | sin paquete | — | hace 2 días | 302 | Apache-2.0 | Python |
-| 156 | `traccia-ai/traccia-py` | +14 | -0.01 (historia parcial) | 0 | — | hace 8 días | 146 | Apache-2.0 | Python |
-| 157 | `vishwanathakuthota/openvals` | +14 | +0.19 (historia parcial) | 0 | — | hace 7 días | 62 | otra licencia | Python |
-| 158 | `agentrebench/AgentRE-Bench` | +14 | -0.03 (historia parcial) | sin paquete | — | hace 30 días | 152 | MIT | Python |
-| 159 | `coldteadotai/abide` | +14 | — (repo nuevo) | sin paquete | — | hace 56 días | 636 | MIT | TypeScript |
-| 160 | `devagrawal09/jev-review` | +14 | — (repo nuevo) | sin paquete | — | hace 2 meses | 710 | MIT | TypeScript |
-| 161 | `ipenywis/laya-ultrafast` | +14 | — (repo nuevo) | sin paquete | — | hace 2 meses | 281 | MIT | Python |
-| 162 | `microsoft/thinkingbox` | +14 | +0.03 (historia parcial) | sin paquete | — | hace 51 días | 125 | MIT | Python |
-| 163 | `Zefan-Cai/Open-Jev` | +14 | — (repo nuevo) | sin paquete | — | hace 2 meses | 454 | MIT | Python |
-| 164 | `acodercat/cave-agent` | +13 | -0.16 | 0 | — | hace 2 meses | 226 | MIT | Python |
-| 165 | `EverMind-AI/SkillCorpus` | +13 | -0.23 (historia parcial) | sin paquete | — | hace 26 días | 712 | Apache-2.0 | Python |
-| 166 | `superagents-lab/jev-search` | +13 | — (repo nuevo) | sin paquete | — | hace 9 días | 566 | MIT | TypeScript |
-| 167 | `wy-coliney/jev-browser-use` | +13 | — (repo nuevo) | sin paquete | — | hace 47 días | 1,216 | MIT | JavaScript |
-| 168 | `facebookresearch/meta-agents-research-environments` | +12 | -0.15 | 0 | — | hace 2 meses | 588 | MIT | Python |
-| 169 | `jwuthri-cloud/Tracely-ai` | +12 | — (repo nuevo) | sin paquete | — | hace 27 días | 845 | MIT | Python |
-| 170 | `Jwuthri/Tracely-ai` | +12 | -0.23 (historia parcial) | sin paquete | — | hace 14 días | 1,120 | MIT | Python |
-| 171 | `zenml-io/kitaru` | +11 | -0.24 (historia parcial) | 0 | — | hace 2 días | 328 | Apache-2.0 | Python |
-| 172 | `BillionsBobby/JevRouter` | +11 | — (repo nuevo) | sin paquete | — | hace 6 días | 475 | MIT | TypeScript |
-| 173 | `FBddcz/embodied-jev` | +11 | — (repo nuevo) | sin paquete | — | hace 2 meses | 343 | MIT | Python |
-| 174 | `whichmen/dxl-commerce-agent` | +11 | -0.18 (historia parcial) | sin paquete | — | hace 21 días | 154 | MIT | Python |
-| 175 | `wandb/weave` | +10 | -0.07 | 3 | — | hace 2 días | 1,153 | Apache-2.0 | Python |
-| 176 | `open-telemetry/opentelemetry-python-genai` | +10 | +0.04 (historia parcial) | 0 | — | hace 1 día | 56 | Apache-2.0 | Python |
-| 177 | `AI45Lab/OpenART` | +10 | -0.08 (historia parcial) | sin paquete | — | hace 6 días | 282 | AGPL-3.0 | Python |
-| 178 | `NocodeMrLi/mini-program-engineering-skill-suite` | +10 | -0.16 (historia parcial) | sin paquete | — | hace 3 días | 105 | MIT | Python |
-| 179 | `OmniJev/PlayJev` | +10 | — (repo nuevo) | sin paquete | — | hace 2 meses | 73 | Apache-2.0 | JavaScript |
-| 180 | `gensecaihq/Wazuh-Autopilot` | +9 | +0.03 (historia parcial) | sin paquete | — | hace 2 meses | 70 | MIT | Python |
-| 181 | `RomanSlack/jev-drone` | +9 | — (repo nuevo) | sin paquete | — | hace 2 meses | 307 | MIT | Python |
-| 182 | `RouteWorks/RouterArena` | +9 | +0.05 | sin paquete | — | hace 19 días | 162 | Apache-2.0 | Python |
-| 183 | `vinnylarouge/jevlike` | +9 | — (repo nuevo) | sin paquete | — | hace 2 meses | 1,374 | MIT | Python |
-| 184 | `openai/openai-guardrails-python` | +8 | -0.06 | 0 | — | hace 4 días | 273 | MIT | Python |
-| 185 | `superlinear-ai/raglite` | +8 | -0.05 | 0 | — | hace 50 días | 1,217 | MPL-2.0 | Python |
-| 186 | `UiPath/coder_eval` | +8 | -0.19 (historia parcial) | 0 | — | hace 1 día | 163 | Apache-2.0 | Python |
-| 187 | `Blackwellboy/model-serving-minefield` | +7 | -0.21 (historia parcial) | sin paquete | — | hace 14 días | 179 | MIT | Python |
-| 188 | `OpenBMB/UltraEval-Audio` | +7 | -0.26 | sin paquete | — | hace 16 días | 334 | Apache-2.0 | Python |
-| 189 | `whitecircle/rise` | +7 | — (repo nuevo) | sin paquete | — | hace 52 días | 147 | Apache-2.0 | Python |
-| 190 | `JudgmentLabs/judgeval` | +6 | -0.13 | 0 | — | hace 2 días | 1,073 | Apache-2.0 | Python |
-| 191 | `meridianlabs-ai/inspect_scout` | +6 | -0.02 | 0 | — | hace 1 día | 95 | MIT | Python |
-| 192 | `rhesis-ai/rhesis` | +6 | -0.29 | 0 | — | hace 1 día | 407 | otra licencia | Python |
+| 1 | `ifixai-ai/iFixAi` | +5,310 | +0.02 (historia parcial) | 0 | 1 | hace 5 días | 47,570 | Apache-2.0 | Python |
+| 2 | `NVIDIA/SkillEvaluator` | +4,172 | +0.95 (historia parcial) | 0 | 2 | hace 2 días | 4,830 | Apache-2.0 | Python |
+| 3 | `vllm-project/vllm` | +1,897 | -0.09 | 46 | 31 | hoy | 98,276 | Apache-2.0 | Python |
+| 4 | `BerriAI/litellm` | +1,830 | -0.10 | 116 | 3 | hoy | 64,561 | otra licencia | Python |
+| 5 | `langfuse/langfuse` | +1,181 | -0.06 | sin paquete | 5 | hace 2 días | 38,251 | otra licencia | TypeScript |
+| 6 | `promptfoo/promptfoo` | +1,168 | -0.15 | 0 | 2 | hace 1 día | 28,042 | MIT | TypeScript |
+| 7 | `harbor-framework/harbor` | +913 | +0.23 | 0 | 4 | hace 1 día | 7,771 | Apache-2.0 | Python |
+| 8 | `maximhq/bifrost` | +844 | +0.05 | 0 | 2 | hoy | 10,226 | Apache-2.0 | Go |
+| 9 | `browser-use/jev-ultrafast` | +713 | — (repo nuevo) | sin paquete | 1 | hace 6 días | 24,868 | MIT | Python |
+| 10 | `OpenByteInc/QuantDinger` | +690 | -0.14 (historia parcial) | sin paquete | 2 | hace 2 días | 14,231 | Apache-2.0 | Python |
+| 11 | `agentgateway/agentgateway` | +673 | +0.22 | 0 | 3 | hace 1 día | 6,669 | Apache-2.0 | Rust |
+| 12 | `openai/openai-agents-python` | +601 | -0.21 | 0 | 3 | hace 1 día | 31,061 | MIT | Python |
+| 13 | `confident-ai/deepeval` | +587 | -0.00 | 7 | 2 | hace 2 días | 19,912 | Apache-2.0 | Python |
+| 14 | `OmniJev/Flide` | +567 | — (repo nuevo) | 0 | 1 | hace 2 días | 595 | Apache-2.0 | Python |
+| 15 | `jackson-cmd/risk-aware-trading-agents` | +534 | — (repo nuevo) | 0 | 1 | hace 2 días | 535 | MIT | Python |
+| 16 | `microsoft/PyRIT` | +527 | +0.56 | sin paquete | 6 | hoy | 5,284 | MIT | Python |
+| 17 | `pydantic/pydantic-ai` | +513 | -0.06 | 0 | 3 | hace 1 día | 21,550 | MIT | Python |
+| 18 | `Tencent/AI-Infra-Guard` | +481 | +0.15 | 0 | 4 | hace 3 días | 7,891 | Apache-2.0 | Python |
+| 19 | `google/adk-python` | +473 | -0.09 | 0 | 5 | hace 2 días | 22,564 | Apache-2.0 | Python |
+| 20 | `stanfordnlp/dspy` | +454 | -0.10 | 0 | 5 | hace 3 días | 39,386 | MIT | Python |
+| 21 | `ccusage/ccusage` | +453 | -0.18 | 0 | 1 | hoy | 19,748 | MIT | Rust |
+| 22 | `data-privacy-stack/presidio` | +451 | +0.05 | 42 | 3 | hace 8 días | 12,206 | MIT | Python |
+| 23 | `NVIDIA/garak` | +423 | +0.13 | 1 | 2 | hace 2 días | 10,324 | Apache-2.0 | Python |
+| 24 | `mlflow/mlflow` | +415 | -0.06 | 360 | 6 | hoy | 29,099 | Apache-2.0 | Python |
+| 25 | `jaredpalmer/kev` | +409 | — (repo nuevo) | sin paquete | 1 | hace 3 días | 10,244 | Apache-2.0 | Python |
+| 26 | `zaxiu88888/issue-rag` | +399 | — (repo nuevo) | sin paquete | 1 | hace 32 días | 507 | MIT | Python |
+| 27 | `Arize-ai/phoenix` | +387 | +0.02 | 6 | 2 | hace 1 día | 12,551 | otra licencia | Python |
+| 28 | `comet-ml/opik` | +372 | -0.06 | 0 | 6 | hace 2 días | 23,572 | Apache-2.0 | Java |
+| 29 | `Phocinae/Phocinae-Largha-150M-v1` | +369 | — (repo nuevo) | sin paquete | 1 | hace 47 días | 916 | Apache-2.0 | Python |
+| 30 | `jev-chat/jev-chat-jarvis` | +361 | — (repo nuevo) | sin paquete | 1 | hace 51 días | 8,600 | MIT | Kotlin |
+| 31 | `SigNoz/signoz` | +330 | -0.03 | sin paquete | — | hace 2 días | 32,789 | otra licencia | TypeScript |
+| 32 | `vibrantlabsai/ragas` | +313 | -0.08 | 25 | — | hace 22 días | 16,548 | Apache-2.0 | Python |
+| 33 | `ShenSeanChen/waku-agent` | +262 | -0.11 (historia parcial) | 0 | — | hace 2 días | 2,397 | MIT | Python |
+| 34 | `kenn-io/agentsview` | +239 | -0.09 (historia parcial) | 0 | — | hoy | 6,621 | MIT | Go |
+| 35 | `UKGovernmentBEIS/inspect_ai` | +237 | +0.22 | 0 | — | hoy | 3,434 | MIT | Python |
+| 36 | `modelcontextprotocol/modelcontextprotocol` | +236 | -0.06 | sin paquete | — | hace 3 días | 9,846 | otra licencia | TypeScript |
+| 37 | `Valen-Team/Roller` | +222 | +0.63 (historia parcial) | 0 | — | hace 5 días | 234 | Apache-2.0 | Python |
+| 38 | `NVIDIA-NeMo/Guardrails` | +209 | +0.05 | 0 | — | hace 5 días | 7,644 | otra licencia | Python |
+| 39 | `modelcontextprotocol/inspector` | +200 | -0.13 | 0 | — | hace 1 día | 11,432 | otra licencia | TypeScript |
+| 40 | `TIGER-AI-Lab/ClawBench` | +199 | +0.03 (historia parcial) | sin paquete | — | hace 3 días | 1,417 | Apache-2.0 | Python |
+| 41 | `IBM/mcp-context-forge` | +194 | +0.06 | 0 | — | hace 2 días | 4,949 | Apache-2.0 | Python |
+| 42 | `awslabs/uaef` | +193 | — (repo nuevo) | sin paquete | — | hace 15 días | 201 | Apache-2.0 | Python |
+| 43 | `openlit/openlit` | +189 | +0.33 | 0 | — | hace 2 días | 3,136 | Apache-2.0 | TypeScript |
+| 44 | `eladlaor/hallucinations-math-lab` | +181 | — (repo nuevo) | sin paquete | — | hace 2 días | 180 | MIT | Python |
+| 45 | `thetahealth/mirobody-eval` | +175 | +0.64 (historia parcial) | sin paquete | — | hace 11 días | 478 | MIT | Python |
+| 46 | `IBM/AssetOpsBench` | +170 | -0.05 | sin paquete | — | hace 6 días | 2,571 | Apache-2.0 | Python |
+| 47 | `sierra-research/tau2-bench` | +169 | +0.06 | sin paquete | — | hace 2 días | 2,576 | MIT | Python |
+| 48 | `tamaratran/fast-jev-compaction` | +165 | — (repo nuevo) | sin paquete | — | hace 2 meses | 8,047 | MIT | TypeScript |
+| 49 | `harveyai/harvey-labs` | +154 | -0.04 (historia parcial) | sin paquete | — | hace 2 días | 1,724 | MIT | Python |
+| 50 | `Kong/kong` | +129 | -0.13 | sin paquete | — | hace 13 días | 44,453 | Apache-2.0 | Lua |
+| 51 | `NVIDIA/auto-ontology-eval` | +128 | +0.50 (historia parcial) | sin paquete | — | hace 3 días | 226 | Apache-2.0 | Python |
+| 52 | `OS-Copilot/OS-Omni` | +128 | +1.55 (historia parcial) | sin paquete | — | hace 8 días | 130 | Apache-2.0 | Python |
+| 53 | `modelscope/evalscope` | +126 | -0.03 | 0 | — | hace 2 días | 3,776 | Apache-2.0 | Python |
+| 54 | `jaegertracing/jaeger` | +124 | -0.01 | 597 | — | hace 1 día | 23,487 | Apache-2.0 | Go |
+| 55 | `mll-lab-nu/embodied-first-exam` | +116 | — (repo nuevo) | 0 | — | hace 1 día | 354 | MIT | Python |
+| 56 | `urchade/GLiNER` | +114 | +0.01 | 3 | — | hace 25 días | 4,337 | Apache-2.0 | Python |
+| 57 | `NVIDIA/AutoFA` | +113 | — (repo nuevo) | 0 | — | hace 2 días | 113 | otra licencia | Python |
+| 58 | `Q00/ouroboros` | +112 | -0.31 (historia parcial) | 0 | — | hace 6 días | 6,410 | MIT | Python |
+| 59 | `open-telemetry/opentelemetry-collector` | +108 | -0.03 | 1,961 | — | hace 2 días | 7,833 | Apache-2.0 | Go |
+| 60 | `modelcontextprotocol/registry` | +103 | -0.10 | 0 | — | hace 5 días | 7,540 | otra licencia | Go |
+| 61 | `snyk/agent-scan` | +99 | -0.16 | sin paquete | — | hace 2 días | 3,314 | Apache-2.0 | Python |
+| 62 | `wzxsdf/DeepRAG` | +99 | +0.80 (historia parcial) | sin paquete | — | hace 1 día | 100 | MIT | Python |
+| 63 | `mizorewww/laya-mlx` | +97 | — (repo nuevo) | 0 | — | hace 3 días | 7,143 | Apache-2.0 | Python |
+| 64 | `truera/trulens` | +94 | +0.10 | 8 | — | hace 2 días | 3,716 | MIT | Python |
+| 65 | `Minglink/dsh-workflows` | +94 | — (repo nuevo) | sin paquete | — | hace 8 días | 326 | MIT | Python |
+| 66 | `TheoLeeCJ/SemIf-OpenJev` | +86 | — (repo nuevo) | sin paquete | — | hace 2 meses | 5,003 | MIT | Python |
+| 67 | `onlyreadai/onlyread` | +85 | — (repo nuevo) | sin paquete | — | hace 3 días | 104 | AGPL-3.0 | TypeScript |
+| 68 | `Agenta-AI/agenta` | +84 | -0.06 | 0 | — | hace 1 día | 4,967 | otra licencia | TypeScript |
+| 69 | `thetahealth/mirobody-env` | +83 | — (repo nuevo) | 0 | — | hace 10 días | 276 | MIT | Python |
+| 70 | `AetherLabsAI/RobotAgentBench` | +79 | — (repo nuevo) | sin paquete | — | hace 31 días | 254 | Apache-2.0 | Python |
+| 71 | `agentscope-ai/OpenJudge` | +78 | -0.03 | 0 | — | hace 2 días | 1,139 | Apache-2.0 | Python |
+| 72 | `lmnr-ai/lmnr` | +78 | -0.03 | 0 | — | hace 9 días | 3,554 | Apache-2.0 | TypeScript |
+| 73 | `MassLab-SII/Harness2` | +75 | — (repo nuevo) | sin paquete | — | hace 6 días | 85 | Apache-2.0 | Python |
+| 74 | `ktwu01/benchmark-radar` | +73 | -0.06 (historia parcial) | sin paquete | — | hace 1 día | 429 | MIT | Python |
+| 75 | `future-agi/future-agi` | +72 | -0.27 (historia parcial) | sin paquete | — | hace 1 día | 2,315 | Apache-2.0 | Python |
+| 76 | `typesafe-ai/skills` | +71 | -0.23 (historia parcial) | sin paquete | — | hace 44 días | 2,939 | MIT | — |
+| 77 | `hustcsking/ibbd-benchmark` | +69 | — (repo nuevo) | sin paquete | — | hace 12 días | 69 | MIT | Python |
+| 78 | `evidentlyai/evidently` | +68 | -0.12 | 8 | — | hace 2 meses | 8,100 | Apache-2.0 | Jupyter Notebook |
+| 79 | `NVIDIA-NeMo/Gym` | +68 | -0.17 | 0 | — | hace 1 día | 1,390 | Apache-2.0 | Python |
+| 80 | `OmniJev/OneJev` | +68 | — (repo nuevo) | sin paquete | — | hace 1 día | 308 | Apache-2.0 | Python |
+| 81 | `feder-cr/jev` | +66 | +0.32 | sin paquete | — | hace 49 días | 953 | MIT | C++ |
+| 82 | `i3T4AN/KADATH` | +66 | -0.00 (historia parcial) | sin paquete | — | hace 43 días | 273 | Apache-2.0 | Python |
+| 83 | `realZachi/pg-jev` | +66 | — (repo nuevo) | sin paquete | — | hace 2 meses | 1,328 | otra licencia | Shell |
+| 84 | `google-research/x-as-policies` | +64 | — (repo nuevo) | sin paquete | — | hace 1 día | 66 | Apache-2.0 | Python |
+| 85 | `open-telemetry/semantic-conventions-genai` | +63 | -0.03 (historia parcial) | sin paquete | — | hace 2 días | 584 | Apache-2.0 | Python |
+| 86 | `jarrodwatts/jev-trader` | +62 | — (repo nuevo) | sin paquete | — | hace 54 días | 3,166 | MIT | TypeScript |
+| 87 | `dottxt-ai/outlines` | +61 | -0.09 | 17 | — | hace 11 días | 16,036 | Apache-2.0 | Python |
+| 88 | `confident-ai/deepteam` | +61 | -0.08 | 0 | — | hace 11 días | 3,137 | Apache-2.0 | Python |
+| 89 | `Valen-Team/Valen` | +61 | — (repo nuevo) | sin paquete | — | hace 6 días | 960 | Apache-2.0 | Python |
+| 90 | `langwatch/langwatch` | +59 | -0.05 | 0 | — | hoy | 5,066 | Apache-2.0 | TypeScript |
+| 91 | `srpadmanabhuni/agentest` | +58 | — (repo nuevo) | 0 | — | hace 1 día | 60 | Apache-2.0 | Python |
+| 92 | `Giskard-AI/giskard-oss` | +58 | -0.04 | sin paquete | — | hace 6 días | 5,991 | Apache-2.0 | Python |
+| 93 | `grafana/tempo` | +55 | -0.05 | 18 | — | hace 2 días | 5,611 | AGPL-3.0 | Go |
+| 94 | `traceloop/openllmetry` | +54 | -0.12 | 4 | — | hace 5 días | 7,568 | Apache-2.0 | Python |
+| 95 | `overmind-core/overmind` | +53 | -0.01 (historia parcial) | 0 | — | hace 1 día | 803 | AGPL-3.0 | Python |
+| 96 | `qybaihe/mu` | +52 | — (repo nuevo) | 0 | — | hace 3 días | 629 | MIT | TypeScript |
+| 97 | `Nova-Silicon/AnalogLayoutWorld` | +51 | — (repo nuevo) | sin paquete | — | hace 5 días | 52 | Apache-2.0 | Python |
+| 98 | `stacklok/toolhive` | +50 | -0.08 | 0 | — | hace 1 día | 2,370 | Apache-2.0 | Go |
+| 99 | `HuangShengZeBlueSky/HookEvo` | +49 | — (repo nuevo) | sin paquete | — | hace 12 días | 78 | MIT | Python |
+| 100 | `sunyasheng/JevGPT` | +49 | — (repo nuevo) | sin paquete | — | hace 28 días | 64 | Apache-2.0 | TypeScript |
+| 101 | `robocurve/inspect-robots` | +48 | -0.17 (historia parcial) | 0 | — | hace 32 días | 792 | MIT | Python |
+| 102 | `Arize-ai/openinference` | +47 | +0.02 | 12 | — | hace 3 días | 1,353 | Apache-2.0 | Python |
+| 103 | `scaleapi/agentenv-framework` | +47 | — (repo nuevo) | 0 | — | hace 1 día | 463 | Apache-2.0 | Python |
+| 104 | `Raj-glitch-max/kubernetes-llm-incident-response-benchmark` | +46 | +0.40 (historia parcial) | sin paquete | — | hace 38 días | 172 | MIT | Python |
+| 105 | `Zihao-Wu06/distillops` | +46 | — (repo nuevo) | sin paquete | — | hace 32 días | 72 | MIT | Python |
+| 106 | `pydantic/logfire` | +45 | -0.14 | 1 | — | hace 1 día | 4,578 | MIT | Python |
+| 107 | `meta-llama/PurpleLlama` | +45 | -0.03 | 0 | — | hace 2 días | 4,503 | otra licencia | Python |
+| 108 | `Danielxu0208/rsi_eval` | +45 | — (repo nuevo) | sin paquete | — | hace 37 días | 470 | Apache-2.0 | Python |
+| 109 | `scaleapi/rsi-benchmark` | +44 | +0.05 (historia parcial) | sin paquete | — | hace 5 días | 160 | MIT | Python |
+| 110 | `dwarkeshsp/clocktower` | +41 | — (repo nuevo) | sin paquete | — | hace 18 días | 66 | otra licencia | Python |
+| 111 | `run-llama/ParseBench` | +40 | -0.29 (historia parcial) | 0 | — | hace 2 días | 666 | Apache-2.0 | Python |
+| 112 | `docker/mcp-gateway` | +39 | -0.13 | 0 | — | hace 17 días | 1,663 | MIT | Go |
+| 113 | `apolinario/decision-index` | +38 | — (repo nuevo) | sin paquete | — | hace 47 días | 127 | MIT | Python |
+| 114 | `mcpjungle/MCPJungle` | +37 | -0.07 | 0 | — | hace 7 días | 1,647 | MPL-2.0 | Go |
+| 115 | `UKGovernmentBEIS/inspect_evals` | +37 | -0.00 | 0 | — | hace 5 días | 772 | MIT | Python |
+| 116 | `awlevin/typesafe-computer-use` | +36 | — (repo nuevo) | sin paquete | — | hace 2 meses | 1,321 | MIT | Python |
+| 117 | `TianyuCodings/NanoJev` | +36 | — (repo nuevo) | sin paquete | — | hace 51 días | 2,608 | MIT | Python |
+| 118 | `MCG-NJU/VideoJev` | +35 | — (repo nuevo) | sin paquete | — | hace 49 días | 328 | Apache-2.0 | Python |
+| 119 | `chunxiaoxx/nautilus-compass` | +34 | -0.13 (historia parcial) | 0 | — | hace 1 día | 1,152 | otra licencia | Python |
+| 120 | `jolie-z/jobhunter-ai` | +34 | — (repo nuevo) | sin paquete | — | hace 28 días | 56 | AGPL-3.0 | Python |
+| 121 | `EvolvingLMMs-Lab/lmms-eval` | +33 | -0.28 | 0 | — | hace 5 días | 4,518 | otra licencia | Python |
+| 122 | `Mapika/decider` | +30 | — (repo nuevo) | 0 | — | hace 47 días | 1,038 | Apache-2.0 | Python |
+| 123 | `oumi-ai/oumi` | +30 | -0.28 | 0 | — | hace 1 día | 9,440 | Apache-2.0 | Python |
+| 124 | `fstandhartinger/jevbench` | +30 | — (repo nuevo) | sin paquete | — | hace 52 días | 362 | MIT | Python |
+| 125 | `keyuchen21/agentic-engineering-handbook` | +30 | -0.18 (historia parcial) | sin paquete | — | hace 7 días | 610 | MIT | Python |
+| 126 | `cisco-ai-defense/mcp-scanner` | +29 | -0.13 | 0 | — | hace 1 día | 1,136 | Apache-2.0 | Python |
+| 127 | `Sahir619/fable-method` | +29 | -0.23 (historia parcial) | sin paquete | — | hace 2 meses | 2,331 | MIT | Python |
+| 128 | `langwatch/scenario` | +27 | -0.08 | 0 | — | hace 1 día | 1,044 | Apache-2.0 | TypeScript |
+| 129 | `socai-io/jev-social` | +27 | — (repo nuevo) | sin paquete | — | hace 28 días | 229 | MIT | JavaScript |
+| 130 | `msoedov/agentic_security` | +26 | -0.07 | 0 | — | hace 4 días | 2,063 | Apache-2.0 | Python |
+| 131 | `Purewhiter/mobilegym` | +25 | -0.35 (historia parcial) | sin paquete | — | hace 58 días | 879 | Apache-2.0 | Python |
+| 132 | `roy-tong/Verovo` | +22 | -0.16 (historia parcial) | 0 | — | hace 1 día | 243 | MIT | Python |
+| 133 | `strands-agents/evals` | +22 | +0.07 | sin paquete | — | hace 2 días | 273 | Apache-2.0 | Python |
+| 134 | `braintrustdata/autoevals` | +21 | -0.07 | 3 | — | hace 1 día | 1,094 | MIT | Python |
+| 135 | `open-telemetry/semantic-conventions` | +21 | +0.03 | sin paquete | — | hace 2 días | 704 | Apache-2.0 | Jinja |
+| 136 | `Rizzo-AI-Academy/rizzo-flow` | +21 | — (repo nuevo) | sin paquete | — | hace 2 meses | 976 | Apache-2.0 | Python |
+| 137 | `METR/hawk` | +20 | +0.14 (historia parcial) | 0 | — | hace 1 día | 124 | MIT | Python |
+| 138 | `shitianfang/jev-use` | +20 | — (repo nuevo) | 0 | — | hace 2 meses | 87 | MIT | JavaScript |
+| 139 | `featherless-ai/simple-jev` | +20 | — (repo nuevo) | sin paquete | — | hace 25 días | 661 | Apache-2.0 | Python |
+| 140 | `langchain-ai/openevals` | +19 | -0.15 | 0 | — | hoy | 1,263 | MIT | Python |
+| 141 | `supercorp-ai/supercov` | +19 | -0.16 (historia parcial) | 0 | — | hoy | 178 | MIT | Rust |
+| 142 | `vals-ai/valkyrie` | +19 | +0.68 | 0 | — | hace 4 días | 80 | AGPL-3.0 | Python |
+| 143 | `ChenJiangxi/BaziQA` | +18 | +0.34 (historia parcial) | sin paquete | — | hace 45 días | 90 | otra licencia | Python |
+| 144 | `milind-soni/tiptour-macos` | +18 | -0.30 (historia parcial) | sin paquete | — | hace 52 días | 710 | otra licencia | Swift |
+| 145 | `hud-evals/hud-python` | +17 | +0.18 | 0 | — | hace 1 día | 339 | MIT | Python |
+| 146 | `droidrun/mobile-jev` | +17 | — (repo nuevo) | sin paquete | — | hace 2 meses | 480 | MIT | JavaScript |
+| 147 | `modelcontextprotocol/conformance` | +16 | +0.21 | 0 | — | hace 26 días | 155 | otra licencia | TypeScript |
+| 148 | `Yinsongxu/LLM2Jev` | +16 | — (repo nuevo) | sin paquete | — | hace 51 días | 496 | Apache-2.0 | Python |
+| 149 | `Knowledgator/GLiClass` | +15 | +0.05 | 0 | — | hace 36 días | 594 | Apache-2.0 | Python |
+| 150 | `tobilg/ai-observer` | +15 | -0.23 (historia parcial) | 0 | — | hace 15 días | 302 | MIT | Go |
+| 151 | `microsoft/SkillLens` | +15 | -0.20 (historia parcial) | sin paquete | — | hace 4 días | 200 | MIT | Python |
+| 152 | `openlayer-ai/jevals` | +15 | — (repo nuevo) | sin paquete | — | hace 29 días | 126 | MIT | Python |
+| 153 | `rokbenko/roboglot` | +15 | -0.21 (historia parcial) | sin paquete | — | hace 3 días | 302 | Apache-2.0 | Python |
+| 154 | `samuelfaj/distill` | +14 | -0.36 (historia parcial) | 0 | — | hace 1 día | 785 | Apache-2.0 | Rust |
+| 155 | `traccia-ai/traccia-py` | +14 | -0.01 (historia parcial) | 0 | — | hace 9 días | 146 | Apache-2.0 | Python |
+| 156 | `vishwanathakuthota/openvals` | +14 | +0.20 (historia parcial) | 0 | — | hace 8 días | 62 | otra licencia | Python |
+| 157 | `coldteadotai/abide` | +14 | — (repo nuevo) | sin paquete | — | hace 57 días | 636 | MIT | TypeScript |
+| 158 | `githubnext/localjev` | +14 | — (repo nuevo) | sin paquete | — | hace 2 meses | 850 | MIT | TypeScript |
+| 159 | `ipenywis/laya-ultrafast` | +14 | — (repo nuevo) | sin paquete | — | hace 2 meses | 281 | MIT | Python |
+| 160 | `microsoft/thinkingbox` | +14 | +0.03 (historia parcial) | sin paquete | — | hace 52 días | 125 | MIT | Python |
+| 161 | `devagrawal09/jev-review` | +13 | — (repo nuevo) | sin paquete | — | hace 2 meses | 710 | MIT | TypeScript |
+| 162 | `facebookresearch/meta-agents-research-environments` | +12 | -0.15 | 0 | — | hace 2 meses | 588 | MIT | Python |
+| 163 | `EverMind-AI/SkillCorpus` | +12 | -0.23 (historia parcial) | sin paquete | — | hace 27 días | 712 | Apache-2.0 | Python |
+| 164 | `jwuthri-cloud/Tracely-ai` | +12 | — (repo nuevo) | sin paquete | — | hace 28 días | 845 | MIT | Python |
+| 165 | `Jwuthri/Tracely-ai` | +12 | -0.22 (historia parcial) | sin paquete | — | hace 15 días | 1,120 | MIT | Python |
+| 166 | `superagents-lab/jev-search` | +12 | — (repo nuevo) | sin paquete | — | hace 10 días | 566 | MIT | TypeScript |
+| 167 | `Zefan-Cai/Open-Jev` | +12 | — (repo nuevo) | sin paquete | — | hace 2 meses | 454 | MIT | Python |
+| 168 | `zenml-io/kitaru` | +11 | -0.25 (historia parcial) | 0 | — | hace 3 días | 328 | Apache-2.0 | Python |
+| 169 | `agentrebench/AgentRE-Bench` | +11 | -0.08 (historia parcial) | sin paquete | — | hace 31 días | 152 | MIT | Python |
+| 170 | `FBddcz/embodied-jev` | +11 | — (repo nuevo) | sin paquete | — | hace 2 meses | 343 | MIT | Python |
+| 171 | `whichmen/dxl-commerce-agent` | +11 | -0.18 (historia parcial) | sin paquete | — | hace 22 días | 154 | MIT | Python |
+| 172 | `wy-coliney/jev-browser-use` | +11 | — (repo nuevo) | sin paquete | — | hace 48 días | 1,216 | MIT | JavaScript |
+| 173 | `open-telemetry/opentelemetry-python-genai` | +10 | +0.04 (historia parcial) | 0 | — | hace 2 días | 56 | Apache-2.0 | Python |
+| 174 | `AI45Lab/OpenART` | +10 | -0.08 (historia parcial) | sin paquete | — | hace 7 días | 282 | AGPL-3.0 | Python |
+| 175 | `BillionsBobby/JevRouter` | +10 | — (repo nuevo) | sin paquete | — | hace 7 días | 475 | MIT | TypeScript |
+| 176 | `NocodeMrLi/mini-program-engineering-skill-suite` | +10 | -0.16 (historia parcial) | sin paquete | — | hace 4 días | 105 | MIT | Python |
+| 177 | `OmniJev/PlayJev` | +10 | — (repo nuevo) | sin paquete | — | hace 2 meses | 73 | Apache-2.0 | JavaScript |
+| 178 | `wandb/weave` | +9 | -0.09 | 3 | — | hace 3 días | 1,153 | Apache-2.0 | Python |
+| 179 | `RomanSlack/jev-drone` | +9 | — (repo nuevo) | sin paquete | — | hace 2 meses | 307 | MIT | Python |
+| 180 | `RouteWorks/RouterArena` | +9 | +0.05 | sin paquete | — | hace 20 días | 162 | Apache-2.0 | Python |
+| 181 | `openai/openai-guardrails-python` | +8 | -0.06 | 0 | — | hace 5 días | 273 | MIT | Python |
+| 182 | `superlinear-ai/raglite` | +8 | -0.04 | 0 | — | hace 51 días | 1,217 | MPL-2.0 | Python |
+| 183 | `gensecaihq/Wazuh-Autopilot` | +8 | -0.01 (historia parcial) | sin paquete | — | hace 2 meses | 70 | MIT | Python |
+| 184 | `vinnylarouge/jevlike` | +8 | — (repo nuevo) | sin paquete | — | hace 2 meses | 1,374 | MIT | Python |
+| 185 | `acodercat/cave-agent` | +7 | -0.25 | 0 | — | hace 2 meses | 226 | MIT | Python |
+| 186 | `UiPath/coder_eval` | +7 | -0.20 (historia parcial) | 0 | — | hace 2 días | 163 | Apache-2.0 | Python |
+| 187 | `OpenBMB/UltraEval-Audio` | +7 | -0.26 | sin paquete | — | hace 17 días | 334 | Apache-2.0 | Python |
+| 188 | `whitecircle/rise` | +7 | — (repo nuevo) | sin paquete | — | hace 53 días | 147 | Apache-2.0 | Python |
+| 189 | `JudgmentLabs/judgeval` | +6 | -0.13 | 0 | — | hace 3 días | 1,073 | Apache-2.0 | Python |
+| 190 | `meridianlabs-ai/inspect_scout` | +6 | -0.02 | 0 | — | hoy | 95 | MIT | Python |
+| 191 | `rhesis-ai/rhesis` | +6 | -0.29 | 0 | — | hace 2 días | 407 | otra licencia | Python |
+| 192 | `Blackwellboy/model-serving-minefield` | +6 | -0.21 (historia parcial) | sin paquete | — | hace 15 días | 179 | MIT | Python |
 | 193 | `ChetasLua/jevmeter` | +6 | — (repo nuevo) | sin paquete | — | hace 2 meses | 117 | MIT | Python |
 | 194 | `mintesnot-teshome/llm-verify` | +6 | +0.14 (historia parcial) | sin paquete | — | hace 2 meses | 50 | MIT | Python |
 | 195 | `MrZoyo/deslop-GPT` | +6 | -0.21 (historia parcial) | sin paquete | — | hace 2 meses | 145 | MIT | Python |
-| 196 | `alem-world/alem-env` | +5 | -0.12 (historia parcial) | 0 | — | hace 11 días | 61 | MIT | Python |
-| 197 | `BichengWang/ai-decision-system` | +5 | +0.05 | 0 | — | hace 3 días | 359 | MIT | Python |
-| 198 | `daseinlabs/open-jev` | +5 | — (repo nuevo) | 0 | — | hace 4 días | 138 | MIT | Python |
-| 199 | `ianarawjo/evalstats` | +5 | -0.32 (historia parcial) | 0 | — | hace 20 días | 134 | otra licencia | Python |
-| 200 | `evaleval/every_eval_ever` | +5 | -0.14 | sin paquete | — | hoy | 143 | MIT | Python |
-| 201 | `genlab-1c/prism` | +5 | -0.13 (historia parcial) | sin paquete | — | hoy | 62 | MIT | Python |
-| 202 | `Heman10x-NGU/Verdict-open-jev` | +5 | — (repo nuevo) | sin paquete | — | hace 2 meses | 120 | otra licencia | Python |
-| 203 | `kingdee/lingee-bench` | +5 | — (repo nuevo) | sin paquete | — | hace 29 días | 191 | Apache-2.0 | Python |
-| 204 | `MemTensor/HaluMem` | +5 | -0.11 | sin paquete | — | hace 38 días | 181 | otra licencia | Python |
-| 205 | `Prism-Shadow/GDPevo` | +5 | -0.19 (historia parcial) | sin paquete | — | hace 37 días | 125 | Apache-2.0 | Python |
-| 206 | `typesafe-ai/system-one-adapter-python` | +5 | -0.24 (historia parcial) | sin paquete | — | hace 2 meses | 409 | MIT | Python |
-| 207 | `virajbhartiya/laya-vs-jev` | +5 | — (repo nuevo) | sin paquete | — | hace 2 meses | 120 | Apache-2.0 | Python |
-| 208 | `agentevals-dev/agentevals` | +4 | -0.35 (historia parcial) | 0 | — | hace 4 días | 172 | Apache-2.0 | Python |
-| 209 | `SalesforceAIResearch/MCP-Universe` | +4 | -0.24 | 0 | — | hace 58 días | 606 | Apache-2.0 | Python |
-| 210 | `UKGovernmentBEIS/hibayes` | +4 | +0.17 (base baja) | 0 | — | hace 1 día | 64 | MIT | Python |
-| 211 | `ZJU-REAL/ageval` | +4 | -0.20 (historia parcial) | 0 | — | hoy | 83 | MIT | Python |
-| 212 | `NanmiCoder/jev-arena` | +4 | — (repo nuevo) | sin paquete | — | hace 2 meses | 127 | MIT | JavaScript |
-| 213 | `openroboto-ai/jev-robot-control` | +4 | — (repo nuevo) | sin paquete | — | hace 2 meses | 69 | otra licencia | Python |
-| 214 | `ritikraj7/cpu-centric-agentic-ai` | +4 | -0.14 | sin paquete | — | hace 2 meses | 60 | MIT | Python |
-| 215 | `Aleph-Alpha-Research/eval-framework` | +3 | +0.10 (base baja) | 0 | — | hoy | 50 | Apache-2.0 | Python |
-| 216 | `Multi-Agent-LLMs/mallm` | +3 | +0.05 (base baja) | 0 | — | hace 56 días | 73 | Apache-2.0 | Python |
-| 217 | `NuGuardAI/nuguard` | +3 | -0.09 (historia parcial) | 0 | — | hace 1 día | 73 | otra licencia | Python |
-| 218 | `PyModel/jev-judge-mcp` | +3 | — (repo nuevo) | 0 | — | hace 15 días | 50 | MIT | Python |
-| 219 | `ahmedEid1/lumen` | +3 | +0.21 (base baja) | sin paquete | — | hace 36 días | 95 | MIT | Python |
-| 220 | `ernie-research/DCore` | +3 | — (repo nuevo) | sin paquete | — | hace 36 días | 50 | MIT | Python |
-| 221 | `iapp-technology/openthai-systemone` | +3 | — (repo nuevo) | sin paquete | — | hace 2 meses | 72 | Apache-2.0 | Python |
-| 222 | `mmastrac/djev` | +3 | — (repo nuevo) | sin paquete | — | hace 2 meses | 120 | Apache-2.0 | Python |
-| 223 | `PhiloLabs/agentic-vbench` | +3 | -0.31 (historia parcial) | sin paquete | — | hace 57 días | 115 | Apache-2.0 | Python |
-| 224 | `Power-Agent/PowerAgentBench` | +3 | -0.02 (historia parcial) | sin paquete | — | hace 33 días | 53 | MIT | Python |
-| 225 | `rzhub/GateMem` | +3 | -0.22 (historia parcial) | sin paquete | — | hace 54 días | 135 | MIT | Python |
-| 226 | `SalesforceAIResearch/Beagle` | +3 | -0.22 (historia parcial) | sin paquete | — | hace 51 días | 106 | Apache-2.0 | Python |
-| 227 | `scaleapi/mcp-atlas` | +3 | -0.22 | sin paquete | — | hace 18 días | 166 | MIT | Python |
-| 228 | `skillberry-ai/cap-evolve` | +3 | -0.19 (historia parcial) | sin paquete | — | hace 5 días | 72 | Apache-2.0 | Python |
-| 229 | `alizahidraja/isnad` | +2 | -0.20 (historia parcial) | 0 | — | hace 39 días | 55 | Apache-2.0 | Python |
-| 230 | `cvs-health/langfair` | +2 | -0.07 (base baja) | 0 | — | hace 2 meses | 263 | otra licencia | Python |
-| 231 | `cvs-health/uqlm` | +2 | -0.26 | 0 | — | hace 27 días | 1,216 | Apache-2.0 | Python |
-| 232 | `HowieHwong/TrustLLM` | +2 | -0.16 (base baja) | 0 | — | hace 2 días | 637 | MIT | Python |
-| 233 | `kyu1204/jgrep` | +2 | — (repo nuevo) | 0 | — | hace 51 días | 64 | MIT | TypeScript |
-| 234 | `adamentwistle/fable-skills` | +2 | -0.22 (historia parcial) | sin paquete | — | hace 11 días | 99 | MIT | Python |
-| 235 | `amazon-science/SWE-PolyBench` | +2 | +0.02 (base baja) | sin paquete | — | hace 11 días | 91 | MIT | Python |
-| 236 | `DeepTempo/socbench` | +2 | -0.21 (historia parcial) | sin paquete | — | hace 5 días | 71 | Apache-2.0 | Python |
-| 237 | `evalaiqa/Eval-ai-library` | +2 | -0.18 | sin paquete | — | hace 3 días | 61 | Apache-2.0 | Python |
+| 196 | `alem-world/alem-env` | +5 | -0.12 (historia parcial) | 0 | — | hace 12 días | 61 | MIT | Python |
+| 197 | `BichengWang/ai-decision-system` | +5 | +0.05 | 0 | — | hoy | 359 | MIT | Python |
+| 198 | `ianarawjo/evalstats` | +5 | -0.32 (historia parcial) | 0 | — | hace 21 días | 134 | otra licencia | Python |
+| 199 | `evaleval/every_eval_ever` | +5 | -0.14 | sin paquete | — | hace 1 día | 143 | MIT | Python |
+| 200 | `genlab-1c/prism` | +5 | -0.13 (historia parcial) | sin paquete | — | hoy | 62 | MIT | Python |
+| 201 | `kingdee/lingee-bench` | +5 | — (repo nuevo) | sin paquete | — | hace 30 días | 191 | Apache-2.0 | Python |
+| 202 | `Prism-Shadow/GDPevo` | +5 | -0.19 (historia parcial) | sin paquete | — | hace 38 días | 125 | Apache-2.0 | Python |
+| 203 | `typesafe-ai/system-one-adapter-python` | +5 | -0.24 (historia parcial) | sin paquete | — | hace 2 meses | 409 | MIT | Python |
+| 204 | `virajbhartiya/laya-vs-jev` | +5 | — (repo nuevo) | sin paquete | — | hace 2 meses | 120 | Apache-2.0 | Python |
+| 205 | `daseinlabs/open-jev` | +4 | — (repo nuevo) | 0 | — | hace 5 días | 138 | MIT | Python |
+| 206 | `SalesforceAIResearch/MCP-Universe` | +4 | -0.24 | 0 | — | hace 59 días | 606 | Apache-2.0 | Python |
+| 207 | `UKGovernmentBEIS/hibayes` | +4 | +0.17 (base baja) | 0 | — | hace 2 días | 64 | MIT | Python |
+| 208 | `ZJU-REAL/ageval` | +4 | -0.20 (historia parcial) | 0 | — | hace 1 día | 83 | MIT | Python |
+| 209 | `MemTensor/HaluMem` | +4 | -0.13 | sin paquete | — | hace 39 días | 181 | otra licencia | Python |
+| 210 | `NanmiCoder/jev-arena` | +4 | — (repo nuevo) | sin paquete | — | hace 2 meses | 127 | MIT | JavaScript |
+| 211 | `openroboto-ai/jev-robot-control` | +4 | — (repo nuevo) | sin paquete | — | hace 2 meses | 69 | otra licencia | Python |
+| 212 | `ritikraj7/cpu-centric-agentic-ai` | +4 | -0.15 | sin paquete | — | hace 2 meses | 60 | MIT | Python |
+| 213 | `agentevals-dev/agentevals` | +3 | -0.37 (historia parcial) | 0 | — | hace 5 días | 172 | Apache-2.0 | Python |
+| 214 | `Aleph-Alpha-Research/eval-framework` | +3 | +0.10 (base baja) | 0 | — | hoy | 50 | Apache-2.0 | Python |
+| 215 | `Multi-Agent-LLMs/mallm` | +3 | +0.05 (base baja) | 0 | — | hace 57 días | 73 | Apache-2.0 | Python |
+| 216 | `NuGuardAI/nuguard` | +3 | -0.09 (historia parcial) | 0 | — | hace 2 días | 73 | otra licencia | Python |
+| 217 | `PyModel/jev-judge-mcp` | +3 | — (repo nuevo) | 0 | — | hace 16 días | 50 | MIT | Python |
+| 218 | `ahmedEid1/lumen` | +3 | +0.21 (base baja) | sin paquete | — | hace 37 días | 95 | MIT | Python |
+| 219 | `Heman10x-NGU/Verdict-open-jev` | +3 | — (repo nuevo) | sin paquete | — | hace 2 meses | 120 | otra licencia | Python |
+| 220 | `iapp-technology/openthai-systemone` | +3 | — (repo nuevo) | sin paquete | — | hace 2 meses | 72 | Apache-2.0 | Python |
+| 221 | `mmastrac/djev` | +3 | — (repo nuevo) | sin paquete | — | hace 2 meses | 120 | Apache-2.0 | Python |
+| 222 | `PhiloLabs/agentic-vbench` | +3 | -0.31 (historia parcial) | sin paquete | — | hace 58 días | 115 | Apache-2.0 | Python |
+| 223 | `Power-Agent/PowerAgentBench` | +3 | -0.02 (historia parcial) | sin paquete | — | hace 34 días | 53 | MIT | Python |
+| 224 | `rzhub/GateMem` | +3 | -0.22 (historia parcial) | sin paquete | — | hace 55 días | 135 | MIT | Python |
+| 225 | `SalesforceAIResearch/Beagle` | +3 | -0.22 (historia parcial) | sin paquete | — | hace 52 días | 106 | Apache-2.0 | Python |
+| 226 | `scaleapi/mcp-atlas` | +3 | -0.22 | sin paquete | — | hace 19 días | 166 | MIT | Python |
+| 227 | `skillberry-ai/cap-evolve` | +3 | -0.19 (historia parcial) | sin paquete | — | hace 6 días | 72 | Apache-2.0 | Python |
+| 228 | `alizahidraja/isnad` | +2 | -0.20 (historia parcial) | 0 | — | hace 40 días | 55 | Apache-2.0 | Python |
+| 229 | `cvs-health/langfair` | +2 | -0.07 (base baja) | 0 | — | hace 2 meses | 263 | otra licencia | Python |
+| 230 | `cvs-health/uqlm` | +2 | -0.26 | 0 | — | hace 28 días | 1,216 | Apache-2.0 | Python |
+| 231 | `HowieHwong/TrustLLM` | +2 | -0.16 (base baja) | 0 | — | hace 3 días | 637 | MIT | Python |
+| 232 | `kyu1204/jgrep` | +2 | — (repo nuevo) | 0 | — | hace 52 días | 64 | MIT | TypeScript |
+| 233 | `adamentwistle/fable-skills` | +2 | -0.22 (historia parcial) | sin paquete | — | hace 12 días | 99 | MIT | Python |
+| 234 | `amazon-science/SWE-PolyBench` | +2 | +0.03 (base baja) | sin paquete | — | hace 12 días | 91 | MIT | Python |
+| 235 | `DeepTempo/socbench` | +2 | -0.21 (historia parcial) | sin paquete | — | hace 6 días | 71 | Apache-2.0 | Python |
+| 236 | `ernie-research/DCore` | +2 | — (repo nuevo) | sin paquete | — | hace 37 días | 50 | MIT | Python |
+| 237 | `evalaiqa/Eval-ai-library` | +2 | -0.18 | sin paquete | — | hace 4 días | 61 | Apache-2.0 | Python |
 | 238 | `harish-gaggar/mcp-server-gateway` | +2 | -0.25 (historia parcial) | sin paquete | — | hace 2 meses | 583 | otra licencia | Python |
-| 239 | `IBM/vakra` | +2 | -0.35 (historia parcial) | sin paquete | — | hace 5 días | 79 | otra licencia | Python |
-| 240 | `KhanCold/merchantbench` | +2 | -0.24 (historia parcial) | sin paquete | — | hace 57 días | 174 | Apache-2.0 | Python |
-| 241 | `llm-d/llm-d-benchmark` | +2 | -0.15 | sin paquete | — | hace 1 día | 80 | Apache-2.0 | Python |
-| 242 | `microsoft/a11y-llm-eval` | +2 | -0.20 | sin paquete | — | hace 3 días | 64 | MIT | Python |
-| 243 | `open-compass/GTA` | +2 | -0.04 (base baja) | sin paquete | — | hace 4 días | 154 | Apache-2.0 | Python |
-| 244 | `terminalworld/TerminalWorld` | +2 | -0.24 (historia parcial) | sin paquete | — | hace 31 días | 56 | Apache-2.0 | Python |
-| 245 | `xinxuxin/keystone-bench` | +2 | -0.25 (historia parcial) | sin paquete | — | hace 47 días | 1,131 | otra licencia | Python |
-| 246 | `dustalov/evalica` | +1 | +0.07 (base baja) | 0 | — | hoy | 68 | Apache-2.0 | Python |
-| 247 | `grounded-ai/grounded_ai` | +1 | -0.42 | 0 | — | hace 50 días | 73 | MIT | Python |
-| 248 | `tolitius/cupel` | +1 | -0.38 (historia parcial) | 0 | — | hace 13 días | 65 | Apache-2.0 | Python |
-| 249 | `ai-infra-bench/ai-infra-bench` | +1 | -0.23 (historia parcial) | sin paquete | — | hace 21 días | 60 | Apache-2.0 | Python |
-| 250 | `cxcscmu/SkillLearnBench` | +1 | -0.23 (historia parcial) | sin paquete | — | hace 2 meses | 93 | MIT | Python |
-| 251 | `Dimweaker/jev-libero` | +1 | — (repo nuevo) | sin paquete | — | hace 2 meses | 87 | MIT | Python |
-| 252 | `Hyr1sky/TheGrandQuiz` | +1 | -0.22 (historia parcial) | sin paquete | — | hace 2 meses | 57 | MIT | Python |
+| 239 | `KhanCold/merchantbench` | +2 | -0.24 (historia parcial) | sin paquete | — | hace 58 días | 174 | Apache-2.0 | Python |
+| 240 | `llm-d/llm-d-benchmark` | +2 | -0.15 | sin paquete | — | hace 2 días | 80 | Apache-2.0 | Python |
+| 241 | `microsoft/a11y-llm-eval` | +2 | -0.20 | sin paquete | — | hace 4 días | 64 | MIT | Python |
+| 242 | `open-compass/GTA` | +2 | -0.04 (base baja) | sin paquete | — | hace 5 días | 154 | Apache-2.0 | Python |
+| 243 | `terminalworld/TerminalWorld` | +2 | -0.24 (historia parcial) | sin paquete | — | hace 32 días | 56 | Apache-2.0 | Python |
+| 244 | `xinxuxin/keystone-bench` | +2 | -0.25 (historia parcial) | sin paquete | — | hace 48 días | 1,131 | otra licencia | Python |
+| 245 | `dustalov/evalica` | +1 | +0.07 (base baja) | 0 | — | hace 1 día | 68 | Apache-2.0 | Python |
+| 246 | `grounded-ai/grounded_ai` | +1 | -0.42 | 0 | — | hace 51 días | 73 | MIT | Python |
+| 247 | `tolitius/cupel` | +1 | -0.38 (historia parcial) | 0 | — | hace 14 días | 65 | Apache-2.0 | Python |
+| 248 | `ai-infra-bench/ai-infra-bench` | +1 | -0.23 (historia parcial) | sin paquete | — | hace 22 días | 60 | Apache-2.0 | Python |
+| 249 | `cxcscmu/SkillLearnBench` | +1 | -0.23 (historia parcial) | sin paquete | — | hace 2 meses | 93 | MIT | Python |
+| 250 | `Dimweaker/jev-libero` | +1 | — (repo nuevo) | sin paquete | — | hace 2 meses | 87 | MIT | Python |
+| 251 | `Hyr1sky/TheGrandQuiz` | +1 | -0.22 (historia parcial) | sin paquete | — | hace 2 meses | 57 | MIT | Python |
+| 252 | `IBM/vakra` | +1 | -0.38 (historia parcial) | sin paquete | — | hace 6 días | 79 | otra licencia | Python |
 | 253 | `jolie-z/Auto-JobHunter` | +1 | -0.29 (historia parcial) | sin paquete | — | hace 2 meses | 91 | otra licencia | Python |
 | 254 | `lykycy123/RoboJEV` | +1 | — (repo nuevo) | sin paquete | — | hace 2 meses | 64 | Apache-2.0 | Python |
 | 255 | `OpenMOSS/SWE-bench-Science` | +1 | -0.24 (historia parcial) | sin paquete | — | hace 2 meses | 88 | MIT | Python |
-| 256 | `OS-Copilot/ScienceBoard` | +1 | -0.11 (base baja) | sin paquete | — | hace 10 días | 142 | MIT | Python |
-| 257 | `pipelinelabai/paperbench-expanded` | +1 | — (repo nuevo) | sin paquete | — | hace 57 días | 50 | MIT | Python |
-| 258 | `StartLuxLabs/DecisionPivot` | +1 | — (repo nuevo) | sin paquete | — | hace 45 días | 155 | Apache-2.0 | Python |
-| 259 | `superwesleyhys-ux/factcircuit` | +1 | -0.25 (historia parcial) | sin paquete | — | hace 57 días | 923 | MIT | Python |
-| 260 | `Towow-ai/Flowness` | +1 | -0.42 (historia parcial) | sin paquete | — | hace 40 días | 109 | Apache-2.0 | Python |
-| 261 | `typesafeainate/dspy-typesafeify` | +1 | — (repo nuevo) | sin paquete | — | hace 2 meses | 67 | MIT | Python |
-| 262 | `jsdhwfmax/EvalForge` | +0 | -0.25 (historia parcial) | 0 | — | hace 19 días | 193 | MIT | Python |
-| 263 | `aaron-for-value/VeriRun` | +0 | -0.25 (historia parcial) | sin paquete | — | hace 2 meses | 284 | Apache-2.0 | Python |
-| 264 | `AliJ026/trace` | +0 | -0.23 (historia parcial) | sin paquete | — | hace 37 días | 50 | MIT | Python |
-| 265 | `glo26/stepshield` | +0 | -0.45 (historia parcial) | sin paquete | — | hace 19 días | 77 | otra licencia | Python |
-| 266 | `hwfengcs/VeriGraph` | +0 | -0.36 (base baja) | sin paquete | — | hoy | 50 | MIT | Python |
-| 267 | `kling01/human-value-allocation` | +0 | — (repo nuevo) | sin paquete | — | hace 46 días | 90 | MIT | Python |
-| 268 | `liguozheng-ac/J-gamelqa` | +0 | -0.25 (historia parcial) | sin paquete | — | hace 50 días | 57 | MIT | Python |
-| 269 | `microsoft/eureka-ml-insights` | +0 | -0.16 (base baja) | sin paquete | — | hace 19 días | 187 | Apache-2.0 | Python |
+| 256 | `OS-Copilot/ScienceBoard` | +1 | -0.11 (base baja) | sin paquete | — | hace 11 días | 142 | MIT | Python |
+| 257 | `StartLuxLabs/DecisionPivot` | +1 | — (repo nuevo) | sin paquete | — | hace 46 días | 155 | Apache-2.0 | Python |
+| 258 | `superwesleyhys-ux/factcircuit` | +1 | -0.25 (historia parcial) | sin paquete | — | hace 58 días | 923 | MIT | Python |
+| 259 | `Towow-ai/Flowness` | +1 | -0.43 (historia parcial) | sin paquete | — | hace 41 días | 109 | Apache-2.0 | Python |
+| 260 | `typesafeainate/dspy-typesafeify` | +1 | — (repo nuevo) | sin paquete | — | hace 2 meses | 67 | MIT | Python |
+| 261 | `jsdhwfmax/EvalForge` | +0 | -0.25 (historia parcial) | 0 | — | hace 20 días | 193 | MIT | Python |
+| 262 | `aaron-for-value/VeriRun` | +0 | -0.25 (historia parcial) | sin paquete | — | hace 2 meses | 284 | Apache-2.0 | Python |
+| 263 | `AliJ026/trace` | +0 | -0.22 (historia parcial) | sin paquete | — | hace 38 días | 50 | MIT | Python |
+| 264 | `glo26/stepshield` | +0 | -0.45 (historia parcial) | sin paquete | — | hace 20 días | 77 | otra licencia | Python |
+| 265 | `hwfengcs/VeriGraph` | +0 | -0.36 (base baja) | sin paquete | — | hace 1 día | 50 | MIT | Python |
+| 266 | `kling01/human-value-allocation` | +0 | — (repo nuevo) | sin paquete | — | hace 47 días | 90 | MIT | Python |
+| 267 | `liguozheng-ac/J-gamelqa` | +0 | -0.25 (historia parcial) | sin paquete | — | hace 51 días | 57 | MIT | Python |
+| 268 | `microsoft/eureka-ml-insights` | +0 | -0.15 (base baja) | sin paquete | — | hace 20 días | 187 | Apache-2.0 | Python |
+| 269 | `pipelinelabai/paperbench-expanded` | +0 | — (repo nuevo) | sin paquete | — | hace 58 días | 50 | MIT | Python |
 | 270 | `Simreal-AI/Simreal-MLBench` | +0 | — (repo nuevo) | sin paquete | — | hace 2 meses | 269 | Apache-2.0 | Python |
 | 271 | `To3akaRin/VLMForge` | +0 | -0.25 (historia parcial) | sin paquete | — | hace 2 meses | 100 | MIT | Python |
 | 272 | `wanqili857-byte/fictionforge` | +0 | -0.25 (historia parcial) | sin paquete | — | hace 2 meses | 56 | MIT | Python |
-| 273 | `Portkey-AI/gateway` *(sin commits en 90 días)* | +169 | -0.14 | 0 | — | hace 6 meses | 13,482 | MIT | TypeScript |
-| 274 | `SWE-bench/SWE-bench` *(sin commits en 90 días)* | +164 | -0.04 | 2 | — | hace 3 meses | 6,302 | MIT | Python |
-| 275 | `guardrails-ai/guardrails` *(sin commits en 90 días)* | +95 | -0.10 | 4 | — | hace 3 meses | 7,668 | Apache-2.0 | Python |
-| 276 | `claw-eval/claw-eval` *(sin commits en 90 días)* | +67 | -0.21 (historia parcial) | sin paquete | — | hace 4 meses | 965 | MIT | Python |
-| 277 | `zapier/AutomationBench` *(sin commits en 90 días)* | +54 | +0.15 (historia parcial) | sin paquete | — | hace 4 meses | 431 | otra licencia | Python |
+| 273 | `Portkey-AI/gateway` *(sin commits en 90 días)* | +167 | -0.14 | 0 | — | hace 6 meses | 13,483 | MIT | TypeScript |
+| 274 | `SWE-bench/SWE-bench` *(sin commits en 90 días)* | +161 | -0.05 | 2 | — | hace 3 meses | 6,302 | MIT | Python |
+| 275 | `guardrails-ai/guardrails` *(sin commits en 90 días)* | +93 | -0.11 | 4 | — | hace 3 meses | 7,669 | Apache-2.0 | Python |
+| 276 | `claw-eval/claw-eval` *(sin commits en 90 días)* | +63 | -0.22 (historia parcial) | sin paquete | — | hace 4 meses | 965 | MIT | Python |
+| 277 | `zapier/AutomationBench` *(sin commits en 90 días)* | +54 | +0.14 (historia parcial) | sin paquete | — | hace 4 meses | 431 | otra licencia | Python |
 | 278 | `AgentOps-AI/agentops` *(sin commits en 90 días)* | +47 | -0.13 | 1 | — | hace 5 meses | 5,990 | MIT | Python |
-| 279 | `stanford-crfm/helm` *(sin commits en 90 días)* | +25 | -0.12 | 1 | — | hace 6 meses | 2,986 | Apache-2.0 | Python |
-| 280 | `pinchbench/skill` *(sin commits en 90 días)* | +19 | -0.41 (historia parcial) | sin paquete | — | hace 6 meses | 1,389 | MIT | Python |
-| 281 | `langchain-ai/agentevals` *(sin commits en 90 días)* | +12 | -0.17 | sin paquete | — | hace 4 meses | 767 | MIT | Python |
+| 279 | `stanford-crfm/helm` *(sin commits en 90 días)* | +24 | -0.13 | 1 | — | hace 6 meses | 2,986 | Apache-2.0 | Python |
+| 280 | `pinchbench/skill` *(sin commits en 90 días)* | +16 | -0.41 (historia parcial) | sin paquete | — | hace 6 meses | 1,389 | MIT | Python |
+| 281 | `langchain-ai/agentevals` *(sin commits en 90 días)* | +11 | -0.18 | sin paquete | — | hace 4 meses | 767 | MIT | Python |
 | 282 | `HealthRex/PhysicianBench` *(sin commits en 90 días)* | +10 | -0.08 (historia parcial) | sin paquete | — | hace 3 meses | 78 | Apache-2.0 | Python |
-| 283 | `LessieAI/people-search-bench` *(sin commits en 90 días)* | +9 | -0.30 (historia parcial) | sin paquete | — | hace 3 meses | 161 | MIT | Python |
+| 283 | `LessieAI/people-search-bench` *(sin commits en 90 días)* | +9 | -0.29 (historia parcial) | sin paquete | — | hace 3 meses | 161 | MIT | Python |
 | 284 | `eval-sys/mcpmark` *(sin commits en 90 días)* | +7 | -0.15 | sin paquete | — | hace 5 meses | 478 | Apache-2.0 | Python |
-| 285 | `TIGER-AI-Lab/RewardHarness` *(sin commits en 90 días)* | +6 | -0.15 (historia parcial) | sin paquete | — | hace 3 meses | 109 | otra licencia | Python |
-| 286 | `pensarai/argus-validation-benchmarks` *(sin commits en 90 días)* | +5 | -0.13 (historia parcial) | sin paquete | — | hace 4 meses | 72 | Apache-2.0 | Python |
-| 287 | `thiientv/godmode` *(sin commits en 90 días)* | +5 | -0.20 (historia parcial) | sin paquete | — | hace 3 meses | 103 | MIT | Python |
+| 285 | `pensarai/argus-validation-benchmarks` *(sin commits en 90 días)* | +5 | -0.14 (historia parcial) | sin paquete | — | hace 4 meses | 72 | Apache-2.0 | Python |
+| 286 | `thiientv/godmode` *(sin commits en 90 días)* | +5 | -0.20 (historia parcial) | sin paquete | — | hace 3 meses | 103 | MIT | Python |
+| 287 | `TIGER-AI-Lab/RewardHarness` *(sin commits en 90 días)* | +5 | -0.17 (historia parcial) | sin paquete | — | hace 3 meses | 109 | otra licencia | Python |
 | 288 | `weavebench/WeaveBench` *(sin commits en 90 días)* | +5 | -0.23 (historia parcial) | sin paquete | — | hace 3 meses | 178 | MIT | Python |
 | 289 | `minghinmatthewlam/openbench` *(sin commits en 90 días)* | +4 | -0.21 (historia parcial) | 0 | — | hace 3 meses | 141 | MIT | Python |
 | 290 | `agentscope-ai/PawBench` *(sin commits en 90 días)* | +4 | -0.27 (historia parcial) | sin paquete | — | hace 4 meses | 130 | Apache-2.0 | Python |
 | 291 | `SKYLENAGE-AI/SWE-CI` *(sin commits en 90 días)* | +4 | -0.40 (historia parcial) | sin paquete | — | hace 5 meses | 186 | Apache-2.0 | Python |
 | 292 | `reacher-z/HarnessBench` *(sin commits en 90 días)* | +3 | -0.15 (historia parcial) | 0 | — | hace 7 meses | 67 | Apache-2.0 | Python |
-| 293 | `alphadl/AdaRubrics` *(sin commits en 90 días)* | +3 | -0.28 (historia parcial) | sin paquete | — | hace 3 meses | 370 | Apache-2.0 | Python |
+| 293 | `alphadl/AdaRubrics` *(sin commits en 90 días)* | +3 | -0.29 (historia parcial) | sin paquete | — | hace 3 meses | 370 | Apache-2.0 | Python |
 | 294 | `jinzijian/EvoTrace` *(sin commits en 90 días)* | +3 | -0.24 (historia parcial) | sin paquete | — | hace 3 meses | 284 | Apache-2.0 | Python |
 | 295 | `OpenDCAI/One-Eval` *(sin commits en 90 días)* | +3 | -0.36 | sin paquete | — | hace 3 meses | 165 | Apache-2.0 | Python |
-| 296 | `traceloop/hub` *(sin commits en 90 días)* | +3 | -0.21 | sin paquete | — | hace 4 meses | 236 | Apache-2.0 | Rust |
+| 296 | `traceloop/hub` *(sin commits en 90 días)* | +3 | -0.22 | sin paquete | — | hace 4 meses | 236 | Apache-2.0 | Rust |
 | 297 | `traceloop/openllmetry-js` *(sin commits en 90 días)* | +2 | -0.21 | 1 | — | hace 5 meses | 414 | Apache-2.0 | TypeScript |
-| 298 | `ai-twinkle/Eval` *(sin commits en 90 días)* | +2 | -0.03 | 0 | — | hace 3 meses | 119 | MIT | Python |
-| 299 | `InternScience/ResearchHarness` *(sin commits en 90 días)* | +2 | -0.23 (historia parcial) | 0 | — | hace 4 meses | 53 | MIT | Python |
-| 300 | `SAP/agent-quality-inspect` *(sin commits en 90 días)* | +2 | -0.40 (historia parcial) | 0 | — | hace 5 meses | 79 | Apache-2.0 | Python |
-| 301 | `OSU-NLP-Group/Mind2Web-2` *(sin commits en 90 días)* | +2 | -0.07 (base baja) | sin paquete | — | hace 9 meses | 116 | MIT | Python |
-| 302 | `ApodexAI/AgentHarness` *(sin commits en 90 días)* | +1 | -0.28 (historia parcial) | sin paquete | — | hace 3 meses | 465 | Apache-2.0 | Python |
+| 298 | `InternScience/ResearchHarness` *(sin commits en 90 días)* | +2 | -0.24 (historia parcial) | 0 | — | hace 4 meses | 53 | MIT | Python |
+| 299 | `SAP/agent-quality-inspect` *(sin commits en 90 días)* | +2 | -0.40 (historia parcial) | 0 | — | hace 5 meses | 79 | Apache-2.0 | Python |
+| 300 | `OSU-NLP-Group/Mind2Web-2` *(sin commits en 90 días)* | +2 | -0.07 (base baja) | sin paquete | — | hace 9 meses | 116 | MIT | Python |
+| 301 | `ai-twinkle/Eval` *(sin commits en 90 días)* | +1 | -0.11 | 0 | — | hace 3 meses | 119 | MIT | Python |
+| 302 | `ApodexAI/AgentHarness` *(sin commits en 90 días)* | +1 | -0.29 (historia parcial) | sin paquete | — | hace 3 meses | 465 | Apache-2.0 | Python |
 | 303 | `CarlWangChina/QwenFeat-Vocal-Score` *(sin commits en 90 días)* | +1 | -0.10 | sin paquete | — | hace 3 meses | 202 | otra licencia | Python |
 | 304 | `InternScience/SciEvalKit` *(sin commits en 90 días)* | +1 | -0.44 | sin paquete | — | hace 3 meses | 88 | Apache-2.0 | Python |
 | 305 | `kingofspace0wzz/agentsocialbench` *(sin commits en 90 días)* | +1 | -0.47 (historia parcial) | sin paquete | — | hace 5 meses | 105 | MIT | Python |
 | 306 | `LeoYeAI/myclaw-bench` *(sin commits en 90 días)* | +1 | -0.48 (historia parcial) | sin paquete | — | hace 4 meses | 223 | MIT | Python |
 | 307 | `SantanderAI/mech-gov-framework` *(sin commits en 90 días)* | +1 | -0.23 (historia parcial) | sin paquete | — | hace 4 meses | 81 | Apache-2.0 | Python |
-| 308 | `sleeepeer/PIArena` *(sin commits en 90 días)* | +1 | -0.32 (historia parcial) | sin paquete | — | hace 3 meses | 57 | MIT | Python |
-| 309 | `solis-team/XRepoTest` *(sin commits en 90 días)* | +1 | -0.24 (historia parcial) | sin paquete | — | hace 3 meses | 168 | otra licencia | Python |
-| 310 | `relari-ai/continuous-eval` *(sin commits en 90 días)* | +0 | -0.09 (base baja) | 0 | — | hace 3 meses | 519 | Apache-2.0 | Python |
-| 311 | `alibaba-multimodal-industrial-ai/IndustryBench` *(sin commits en 90 días)* | +0 | -0.49 (historia parcial) | sin paquete | — | hace 5 meses | 159 | MIT | Python |
-| 312 | `autolabhq/autolab` *(sin commits en 90 días)* | +0 | -0.40 (historia parcial) | sin paquete | — | hace 3 meses | 172 | Apache-2.0 | Python |
-| 313 | `cimeister/tokenizer-intrinsic-evals` *(sin commits en 90 días)* | +0 | -0.05 (base baja) | sin paquete | — | hace 3 meses | 58 | otra licencia | Python |
-| 314 | `MiroMindAI/MiroEval` *(sin commits en 90 días)* | +0 | -0.40 (historia parcial) | sin paquete | — | hace 8 meses | 52 | Apache-2.0 | Python |
+| 308 | `solis-team/XRepoTest` *(sin commits en 90 días)* | +1 | -0.24 (historia parcial) | sin paquete | — | hace 3 meses | 168 | otra licencia | Python |
+| 309 | `relari-ai/continuous-eval` *(sin commits en 90 días)* | +0 | -0.09 (base baja) | 0 | — | hace 3 meses | 519 | Apache-2.0 | Python |
+| 310 | `alibaba-multimodal-industrial-ai/IndustryBench` *(sin commits en 90 días)* | +0 | -0.49 (historia parcial) | sin paquete | — | hace 5 meses | 159 | MIT | Python |
+| 311 | `autolabhq/autolab` *(sin commits en 90 días)* | +0 | -0.41 (historia parcial) | sin paquete | — | hace 3 meses | 172 | Apache-2.0 | Python |
+| 312 | `cimeister/tokenizer-intrinsic-evals` *(sin commits en 90 días)* | +0 | -0.05 (base baja) | sin paquete | — | hace 3 meses | 58 | otra licencia | Python |
+| 313 | `MiroMindAI/MiroEval` *(sin commits en 90 días)* | +0 | -0.40 (historia parcial) | sin paquete | — | hace 8 meses | 52 | Apache-2.0 | Python |
+| 314 | `sleeepeer/PIArena` *(sin commits en 90 días)* | +0 | -0.36 (historia parcial) | sin paquete | — | hace 3 meses | 57 | MIT | Python |
 
 ## Fichas de los finalistas (resumen del README hecho por el LLM; no son métricas)
 
@@ -332,14 +332,14 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 - **Para qué sirve:** Auditar y validar el comportamiento de agentes de IA antes de desplegarlos en producción.; Detectar errores, sesgos, manipulaciones y acciones no autorizadas en agentes conversacionales.; Proporcionar informes y puntuaciones de alineación operativa y cumplimiento de buenas prácticas.; Integrar auditorías en pipelines CI/CD mediante la CLI para gating automático.; Permitir a usuarios probar sus propios agentes mediante endpoints compatibles con OpenAI.; Utilizar plugins/skills en entornos de coding como Claude Code, Cursor o VS Code para ejecutar auditorías desde el propio agente.
 - **Categoría (según el README):** CLI
 - Requisitos: —
-- Edad: 222 días · repos dependientes: 0
+- Edad: 223 días · repos dependientes: 0
 
 ### `NVIDIA/SkillEvaluator`
 - **Qué es:** SkillEvaluator es una herramienta CLI de Python que evalúa y mejora habilidades y plugins de agentes de IA, verificando calidad, seguridad, compatibilidad y el impacto real en los resultados.
 - **Para qué sirve:** Validar la calidad, esquema, versión y cumplimiento de licencias de una skill de agente IA.; Escanear la skill en busca de vulnerabilidades, secretos y problemas de integridad de código.; Comprobar la compatibilidad de la skill con diferentes agentes mediante Harness Check.; Detectar superposición o duplicación de guías entre skills usando deduplicación basada en embeddings.; Evaluar el efecto real de la skill en el desempeño del agente mediante evaluaciones en vivo.; Integrar validaciones automáticas en pipelines CI/CD (GitHub, GitLab) para aplicar gates antes del merge.
 - **Categoría (según el README):** CLI
 - Requisitos: —
-- Edad: 164 días · repos dependientes: 0
+- Edad: 165 días · repos dependientes: 0
 
 ### `vllm-project/vllm`
 - **Qué es:** vLLM es una biblioteca rápida y fácil de usar para la inferencia y el servicio de grandes modelos de lenguaje (LLM).
@@ -388,14 +388,14 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 - **Para qué sirve:** Automatizar tareas en el navegador a partir de una sola meta en lenguaje natural; Realizar búsquedas y rellenar formularios, como buscar vuelos de Zürich a London; Navegar y abrir artículos específicos, por ejemplo en Wikipedia; Ejecutar demostraciones locales con inspección de elementos y depuración; Integrarse como modelo hospedado en Browser Use Cloud (modelo "bu-ultrafast"); Experimentar con agentes de IA y la infraestructura TypeSafe en proyectos de automatización
 - **Categoría (según el README):** librería
 - Requisitos: —
-- Edad: 80 días · repos dependientes: —
+- Edad: 81 días · repos dependientes: —
 
 ### `OpenByteInc/QuantDinger`
 - **Qué es:** QuantDinger es una plataforma de código abierto para investigación y ejecución de trading asistida por IA, que permite convertir ideas de trading en estrategias Python, realizar backtests, paper trading, ejecución en vivo y monitoreo, todo en un stack auto‑alojado.
 - **Para qué sirve:** Crear y probar estrategias de trading en Python; Ejecutar paper trading y trading en vivo con brokers y exchanges; Realizar backtesting y experimentos de factor y optimización; Acceder a investigación de mercado mediante múltiples proveedores de IA; Utilizar la librería comunitaria de indicadores y estrategias listas para usar; Monitorear y auditar operaciones mediante dashboards y logs
 - **Categoría (según el README):** plataforma
 - Requisitos: —
-- Edad: 342 días · repos dependientes: —
+- Edad: 343 días · repos dependientes: —
 
 ### `agentgateway/agentgateway`
 - **Qué es:** Agentgateway es un proxy de código abierto basado en protocolos AI‑native (MCP y A2A) que brinda seguridad, observabilidad y gobernanza para la comunicación entre agentes, LLMs y herramientas.
@@ -423,21 +423,14 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 - **Para qué sirve:** Servir modelos de decisión Jev mediante la API `/v1/systemone`.; Acelerar la inferencia multimodal (texto, audio, imágenes) en GPUs NVIDIA, AMD y Apple silicon.; Ejecutar múltiples preguntas en un solo pase de forward gracias al forkeo exacto de estado.; Desplegar servicios de inferencia usando paquetes Python o contenedores Docker.; Procesar tareas masivas, como etiquetado de correos electrónicos, de forma ultrarrápida.; Proveer comandos de línea (`flide serve`, `flide verify`) para verificación y despliegue.
 - **Categoría (según el README):** CLI
 - Requisitos: —
-- Edad: 42 días · repos dependientes: 0
+- Edad: 43 días · repos dependientes: 0
 
 ### `jackson-cmd/risk-aware-trading-agents`
 - **Qué es:** Risk‑Aware Trading Agents es un benchmark y conjunto de herramientas para agentes de trading impulsados por LLM, que reproducen noticias al minuto, ofrecen backtests sin sesgo de futuro y proporcionan agentes AI para operar acciones de EE. UU.
 - **Para qué sirve:** Operar acciones estadounidenses siguiendo reglas claras (compras en retrocesos, mantener efectivo, evitar ventas por pánico).; Realizar backtests sin look‑ahead bias usando replay de noticias minuto a minuto y órdenes al siguiente open.; Evaluar y comparar agentes de trading LLM mediante datos de mercados congelados y un leaderboard público.; Probar estrategias descritas en lenguaje natural con LLM como Claude, Codex o Gemini sin necesidad de claves API.; Paper‑trading de múltiples estrategias simultáneas contra el benchmark SPY con dinero simulado.; Utilizar la interfaz CLI, el dashboard web, la versión móvil o contenedores Docker para investigación y trading automatizado.
 - **Categoría (según el README):** benchmark
 - Requisitos: —
-- Edad: 23 días · repos dependientes: 0
-
-### `pydantic/pydantic-ai`
-- **Qué es:** Pydantic AI es un SDK de IA para Python que permite crear agentes tipados y extensibles, compatibles con cualquier modelo y con soporte para interfaces web, terminal, voz y ejecución en segundo plano.
-- **Para qué sirve:** Crear agentes de IA tipados y extensibles para distintas interfaces (web, terminal, voz, colas en background).; Desarrollar agentes de codificación con acceso a archivos, ejecución de shell y contexto de repositorio.; Extraer datos estructurados mediante salidas tipadas y herramientas personalizadas.; Ejecutar flujos de trabajo duraderos integrados con Temporal, Prefect, DBOS y otras plataformas.; Implementar asistentes de voz en tiempo real usando modelos como OpenAI Realtime, Gemini Live o Azure.; Generar imágenes y embeddings directamente sin necesidad de un agente.
-- **Categoría (según el README):** librería
-- Requisitos: —
-- Edad: 2.5 años · repos dependientes: 0
+- Edad: 24 días · repos dependientes: 0
 
 ### `microsoft/PyRIT`
 - **Qué es:** PyRIT es una herramienta de código abierto en Python para identificar riesgos de seguridad y seguridad en sistemas de IA generativa mediante escaneos automáticos, ataques multi‑turn adaptativos y pruebas dirigidas por humanos.
@@ -445,6 +438,13 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 - **Categoría (según el README):** app
 - Requisitos: —
 - Edad: 3.0 años · repos dependientes: —
+
+### `pydantic/pydantic-ai`
+- **Qué es:** Pydantic AI es un SDK de IA para Python que permite crear agentes tipados y extensibles, compatibles con cualquier modelo y con soporte para interfaces web, terminal, voz y ejecución en segundo plano.
+- **Para qué sirve:** Crear agentes de IA tipados y extensibles para distintas interfaces (web, terminal, voz, colas en background).; Desarrollar agentes de codificación con acceso a archivos, ejecución de shell y contexto de repositorio.; Extraer datos estructurados mediante salidas tipadas y herramientas personalizadas.; Ejecutar flujos de trabajo duraderos integrados con Temporal, Prefect, DBOS y otras plataformas.; Implementar asistentes de voz en tiempo real usando modelos como OpenAI Realtime, Gemini Live o Azure.; Generar imágenes y embeddings directamente sin necesidad de un agente.
+- **Categoría (según el README):** librería
+- Requisitos: —
+- Edad: 2.5 años · repos dependientes: 0
 
 ### `Tencent/AI-Infra-Guard`
 - **Qué es:** AI-Infra-Guard (A.I.G) es una plataforma de red teaming para IA que integra escaneo de infraestructura, comprobación de cumplimiento de seguridad, evaluación de vulnerabilidades de LLM, escáneres de agentes y skills, y un sistema de plugins para detectar y mitigar riesgos en entornos de IA.
@@ -460,12 +460,12 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 - Requisitos: —
 - Edad: 1.7 años · repos dependientes: 0
 
-### `data-privacy-stack/presidio`
-- **Qué es:** Presidio es un SDK de protección de datos que permite identificar y desidentificar información personal (PII) en texto e imágenes, ofreciendo analizadores, anonimizadores y redactor de imágenes, con soporte para personalización y despliegue en múltiples plataformas.
-- **Para qué sirve:** Identificar información personal (PII) en texto no estructurado; Anonimizar o eliminar datos sensibles en texto; Redactar información personal en imágenes y archivos DICOM; Crear reconocedores personalizados de PII mediante NER, expresiones regulares o reglas; Integrar detección de PII con modelos externos; Desplegar flujos de detección y desidentificación en entornos Python, PySpark, Docker o Kubernetes
-- **Categoría (según el README):** librería
+### `stanfordnlp/dspy`
+- **Qué es:** DSPy es un framework de Python que permite programar modelos de lenguaje mediante código declarativo, optimizando prompts y pesos para crear sistemas de IA modulares y auto‑mejorables.
+- **Para qué sirve:** Construir clasificadores simples basados en modelos de lenguaje.; Crear pipelines RAG (retrieval‑augmented generation) avanzados.; Desarrollar bucles de agentes inteligentes.; Optimizar prompts y pesos de los modelos para mejorar la calidad de salida.; Componer sistemas que integren recuperación de información y generación de texto.; Generar pipelines auto‑mejorables mediante compilación declarativa.
+- **Categoría (según el README):** framework
 - Requisitos: —
-- Edad: 8.6 años · repos dependientes: 49
+- Edad: 3.9 años · repos dependientes: 3
 
 ### `ccusage/ccusage`
 - **Qué es:** ccusage es una herramienta de línea de comandos que analiza el uso de tokens y los costos de los agentes de codificación locales, generando reportes estructurados.
@@ -474,19 +474,12 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 - Requisitos: —
 - Edad: 1.5 años · repos dependientes: 0
 
-### `stanfordnlp/dspy`
-- **Qué es:** DSPy es un framework de Python que permite programar modelos de lenguaje mediante código declarativo, optimizando prompts y pesos para crear sistemas de IA modulares y auto‑mejorables.
-- **Para qué sirve:** Construir clasificadores simples basados en modelos de lenguaje.; Crear pipelines RAG (retrieval‑augmented generation) avanzados.; Desarrollar bucles de agentes inteligentes.; Optimizar prompts y pesos de los modelos para mejorar la calidad de salida.; Componer sistemas que integren recuperación de información y generación de texto.; Generar pipelines auto‑mejorables mediante compilación declarativa.
-- **Categoría (según el README):** framework
+### `data-privacy-stack/presidio`
+- **Qué es:** Presidio es un SDK de protección de datos que permite identificar y desidentificar información personal (PII) en texto e imágenes, ofreciendo analizadores, anonimizadores y redactor de imágenes, con soporte para personalización y despliegue en múltiples plataformas.
+- **Para qué sirve:** Identificar información personal (PII) en texto no estructurado; Anonimizar o eliminar datos sensibles en texto; Redactar información personal en imágenes y archivos DICOM; Crear reconocedores personalizados de PII mediante NER, expresiones regulares o reglas; Integrar detección de PII con modelos externos; Desplegar flujos de detección y desidentificación en entornos Python, PySpark, Docker o Kubernetes
+- **Categoría (según el README):** librería
 - Requisitos: —
-- Edad: 3.9 años · repos dependientes: 3
-
-### `zaxiu88888/issue-rag`
-- **Qué es:** issue-rag es un asistente de soporte basado en recuperación aumentada (RAG) que evalúa automáticamente la calidad de respuestas a issues de proyectos reales, midiendo precisión, tasa de fabricaciones y auditando su propio juzgador.
-- **Para qué sirve:** Medir la efectividad del enfoque RAG en la respuesta a issues de proyectos open‑source.; Proveer un conjunto de evaluación con preguntas reales (títulos de issues) y respuestas de mantenedores revisadas a mano.; Comparar distintas configuraciones de recuperación (BM25, dense, híbrido, rerank).; Auditar y calibrar el juzgador de respuestas mediante rúbricas y revisiones humanas.; Facilitar la repetición del experimento en otros repositorios mediante una pipeline reproducible.; Permitir extraer el corpus de issues y ejecutar evaluaciones usando diferentes modelos o APIs.
-- **Categoría (según el README):** CLI
-- Requisitos: —
-- Edad: 34 días · repos dependientes: —
+- Edad: 8.6 años · repos dependientes: 49
 
 ### `NVIDIA/garak`
 - **Qué es:** garak es una herramienta de línea de comandos (CLI) que escanea vulnerabilidades en modelos y aplicaciones basados en LLM mediante probes, detección y evaluación de fallos como alucinaciones, fuga de datos, inyección de prompts, toxicidad y jailbreaks.
@@ -507,7 +500,14 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 - **Para qué sirve:** Responder preguntas de sí/no, opción múltiple y puntuación en una sola solicitud con probabilidades calibradas.; Reemplazar a Jev utilizando el SDK de TypeSafe sin cambios de código.; Desplegar un endpoint HTTPS escalable que se ajusta a cero cuando está inactivo.; Procesar documentos de hasta 65 536 tokens en GPU (CUDA) o Apple Silicon (MLX).; Ejecutar el modelo localmente mediante una CLI o servidor Python.; Fine‑tuning del modelo con datos etiquetados propios para adaptarlo a categorías o idiomas específicos.
 - **Categoría (según el README):** servicio
 - Requisitos: —
-- Edad: 79 días · repos dependientes: —
+- Edad: 80 días · repos dependientes: —
+
+### `zaxiu88888/issue-rag`
+- **Qué es:** issue-rag es un asistente de soporte basado en recuperación aumentada (RAG) que evalúa automáticamente la calidad de respuestas a issues de proyectos reales, midiendo precisión, tasa de fabricaciones y auditando su propio juzgador.
+- **Para qué sirve:** Medir la efectividad del enfoque RAG en la respuesta a issues de proyectos open‑source.; Proveer un conjunto de evaluación con preguntas reales (títulos de issues) y respuestas de mantenedores revisadas a mano.; Comparar distintas configuraciones de recuperación (BM25, dense, híbrido, rerank).; Auditar y calibrar el juzgador de respuestas mediante rúbricas y revisiones humanas.; Facilitar la repetición del experimento en otros repositorios mediante una pipeline reproducible.; Permitir extraer el corpus de issues y ejecutar evaluaciones usando diferentes modelos o APIs.
+- **Categoría (según el README):** CLI
+- Requisitos: —
+- Edad: 35 días · repos dependientes: —
 
 ### `Arize-ai/phoenix`
 - **Qué es:** Arize Phoenix es una plataforma de observabilidad de IA de código abierto diseñada para experimentación, evaluación y depuración de aplicaciones de LLM.
@@ -528,14 +528,14 @@ Orden: **Estrellas ganadas (30 d)** descendente. Repos sin commits en 90 días a
 - **Para qué sirve:** Aprobación y rechazo automático de solicitudes o eventos (e.g., facturas, acciones de sistemas).; Selección de herramientas o acciones dentro de un conjunto finito de opciones.; Valoración de criterios cuantitativos, como puntuaciones de candidatos o riesgos.; Filtrado y validación de salidas de otros sistemas antes de su uso.; Reducción de costes de inferencia al ejecutar decisiones localmente sin tokens de API.; Implementación de guardrails de seguridad en pipelines de IA con decisiones determinísticas.
 - **Categoría (según el README):** app
 - Requisitos: —
-- Edad: 58 días · repos dependientes: —
+- Edad: 59 días · repos dependientes: —
 
 ### `jev-chat/jev-chat-jarvis`
 - **Qué es:** jev-chat es un asistente de decisiones para conversaciones que primero interpreta la intención, evalúa el riesgo y propone la mejor respuesta antes de rellenar el cuadro de mensaje.
 - **Para qué sirve:** Analizar conversaciones y determinar la intención del interlocutor; Evaluar el riesgo del momento antes de responder; Generar y clasificar respuestas sugeridas para que el usuario elija; Asistir en apps de mensajería como WhatsApp, QQ, Feishu y X en Android; Proveer ayuda en escritorio (Windows, macOS) mediante captura de pantalla y OCR; Ofrecer un teclado personalizado en iOS que muestra intención, riesgo y respuestas
 - **Categoría (según el README):** app
 - Requisitos: —
-- Edad: 75 días · repos dependientes: —
+- Edad: 76 días · repos dependientes: —
 
 ## Consumo de API
 

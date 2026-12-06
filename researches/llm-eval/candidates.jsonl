@@ -13,17 +13,17 @@
 {"finalist": true, "repo": "confident-ai/deepeval", "sources": ["search:llm evaluation framework language:python", "search:topic:llm-evaluation language:python", "awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": true, "repo": "OmniJev/Flide", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": true, "repo": "jackson-cmd/risk-aware-trading-agents", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
-{"finalist": true, "repo": "pydantic/pydantic-ai", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": true, "repo": "microsoft/PyRIT", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": true, "repo": "pydantic/pydantic-ai", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": true, "repo": "Tencent/AI-Infra-Guard", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": true, "repo": "google/adk-python", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": true, "repo": "data-privacy-stack/presidio", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": true, "repo": "ccusage/ccusage", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": true, "repo": "stanfordnlp/dspy", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
-{"finalist": true, "repo": "zaxiu88888/issue-rag", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
+{"finalist": true, "repo": "ccusage/ccusage", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": true, "repo": "data-privacy-stack/presidio", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": true, "repo": "NVIDIA/garak", "sources": ["search:topic:llm-evaluation language:python", "awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": true, "repo": "mlflow/mlflow", "sources": ["search:topic:llm-evaluation language:python", "awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": true, "repo": "jaredpalmer/kev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": true, "repo": "zaxiu88888/issue-rag", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": true, "repo": "Arize-ai/phoenix", "sources": ["search:topic:llm-evaluation language:python", "awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": true, "repo": "comet-ml/opik", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": true, "repo": "Phocinae/Phocinae-Largha-150M-v1", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
@@ -32,192 +32,191 @@
 {"finalist": false, "repo": "vibrantlabsai/ragas", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "ShenSeanChen/waku-agent", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "kenn-io/agentsview", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "modelcontextprotocol/modelcontextprotocol", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "UKGovernmentBEIS/inspect_ai", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": false, "repo": "modelcontextprotocol/modelcontextprotocol", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "Valen-Team/Roller", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "NVIDIA-NeMo/Guardrails", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "TIGER-AI-Lab/ClawBench", "sources": ["search:topic:llm-evaluation language:python", "search:agent evaluation benchmark language:python", "awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "modelcontextprotocol/inspector", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": false, "repo": "TIGER-AI-Lab/ClawBench", "sources": ["search:topic:llm-evaluation language:python", "search:agent evaluation benchmark language:python", "awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "IBM/mcp-context-forge", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "awslabs/uaef", "sources": ["search:llm evaluation framework language:python", "search:topic:llm-evaluation language:python", "search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "openlit/openlit", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "eladlaor/hallucinations-math-lab", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "thetahealth/mirobody-eval", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "tamaratran/fast-jev-compaction", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
-{"finalist": false, "repo": "sierra-research/tau2-bench", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "IBM/AssetOpsBench", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "sierra-research/tau2-bench", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": false, "repo": "tamaratran/fast-jev-compaction", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "harveyai/harvey-labs", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "NVIDIA/auto-ontology-eval", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "Kong/kong", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": false, "repo": "NVIDIA/auto-ontology-eval", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "OS-Copilot/OS-Omni", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "modelscope/evalscope", "sources": ["search:llm evaluation framework language:python", "search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "jaegertracing/jaeger", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "OS-Copilot/OS-Omni", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "urchade/GLiNER", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "mll-lab-nu/embodied-first-exam", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "Q00/ouroboros", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "urchade/GLiNER", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "NVIDIA/AutoFA", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "Q00/ouroboros", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "open-telemetry/opentelemetry-collector", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "modelcontextprotocol/registry", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "snyk/agent-scan", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "Minglink/dsh-workflows", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "mizorewww/laya-mlx", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "wzxsdf/DeepRAG", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "thetahealth/mirobody-env", "sources": ["search:topic:llm-evaluation language:python", "search:agent evaluation benchmark language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "mizorewww/laya-mlx", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "truera/trulens", "sources": ["search:topic:llm-evaluation language:python", "search:llm evals language:python", "awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "AetherLabsAI/RobotAgentBench", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "Minglink/dsh-workflows", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "TheoLeeCJ/SemIf-OpenJev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "onlyreadai/onlyread", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "Agenta-AI/agenta", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": false, "repo": "thetahealth/mirobody-env", "sources": ["search:topic:llm-evaluation language:python", "search:agent evaluation benchmark language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "AetherLabsAI/RobotAgentBench", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "agentscope-ai/OpenJudge", "sources": ["search:llm evaluation framework language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "lmnr-ai/lmnr", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "OmniJev/OneJev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
-{"finalist": false, "repo": "ktwu01/benchmark-radar", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "MassLab-SII/Harness2", "sources": ["search:topic:llm-evaluation language:python", "search:agent evaluation benchmark language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "typesafe-ai/skills", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "ktwu01/benchmark-radar", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "future-agi/future-agi", "sources": ["search:topic:llm-evaluation language:python", "search:llm evals language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "NVIDIA-NeMo/Gym", "sources": ["search:topic:llm-evaluation language:python", "search:agent evaluation benchmark language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "evidentlyai/evidently", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "feder-cr/jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "typesafe-ai/skills", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "hustcsking/ibbd-benchmark", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "realZachi/pg-jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "evidentlyai/evidently", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": false, "repo": "NVIDIA-NeMo/Gym", "sources": ["search:topic:llm-evaluation language:python", "search:agent evaluation benchmark language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "OmniJev/OneJev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "feder-cr/jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "i3T4AN/KADATH", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "Danielxu0208/rsi_eval", "sources": ["search:topic:llm-evaluation language:python", "search:agent evaluation benchmark language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "realZachi/pg-jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "google-research/x-as-policies", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "open-telemetry/semantic-conventions-genai", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "dottxt-ai/outlines", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "jarrodwatts/jev-trader", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
-{"finalist": false, "repo": "Valen-Team/Valen", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "dottxt-ai/outlines", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "confident-ai/deepteam", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": false, "repo": "Valen-Team/Valen", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "langwatch/langwatch", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "Giskard-AI/giskard-oss", "sources": ["search:topic:llm-evaluation language:python", "awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "srpadmanabhuni/agentest", "sources": ["search:topic:llm-evaluation language:python", "search:llm evals language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "Giskard-AI/giskard-oss", "sources": ["search:topic:llm-evaluation language:python", "awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "grafana/tempo", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "dwarkeshsp/clocktower", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "traceloop/openllmetry", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "overmind-core/overmind", "sources": ["search:topic:llm-evaluation language:python", "search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "qybaihe/mu", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
-{"finalist": false, "repo": "stacklok/toolhive", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "Nova-Silicon/AnalogLayoutWorld", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "scaleapi/agentenv-framework", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "robocurve/inspect-robots", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "stacklok/toolhive", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "HuangShengZeBlueSky/HookEvo", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "sunyasheng/JevGPT", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "robocurve/inspect-robots", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "Arize-ai/openinference", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": false, "repo": "scaleapi/agentenv-framework", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "Raj-glitch-max/kubernetes-llm-incident-response-benchmark", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "scaleapi/rsi-benchmark", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "Zihao-Wu06/distillops", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "pydantic/logfire", "sources": ["search:llm evals language:python", "awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "meta-llama/PurpleLlama", "sources": ["awesome:OmniJev/awesome-jev-gallery", "awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "mcpjungle/MCPJungle", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": false, "repo": "Danielxu0208/rsi_eval", "sources": ["search:topic:llm-evaluation language:python", "search:agent evaluation benchmark language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "scaleapi/rsi-benchmark", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "dwarkeshsp/clocktower", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "run-llama/ParseBench", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "docker/mcp-gateway", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "UKGovernmentBEIS/inspect_evals", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "apolinario/decision-index", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
-{"finalist": false, "repo": "TianyuCodings/NanoJev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "mcpjungle/MCPJungle", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": false, "repo": "UKGovernmentBEIS/inspect_evals", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "awlevin/typesafe-computer-use", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
-{"finalist": false, "repo": "EvolvingLMMs-Lab/lmms-eval", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "TianyuCodings/NanoJev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "MCG-NJU/VideoJev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "chunxiaoxx/nautilus-compass", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "jolie-z/jobhunter-ai", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "oumi-ai/oumi", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "cisco-ai-defense/mcp-scanner", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "fstandhartinger/jevbench", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "EvolvingLMMs-Lab/lmms-eval", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "Mapika/decider", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "oumi-ai/oumi", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "fstandhartinger/jevbench", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "keyuchen21/agentic-engineering-handbook", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "langwatch/scenario", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": false, "repo": "cisco-ai-defense/mcp-scanner", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "Sahir619/fable-method", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "langwatch/scenario", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "socai-io/jev-social", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "msoedov/agentic_security", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "Purewhiter/mobilegym", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "open-telemetry/semantic-conventions", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "roy-tong/Verovo", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "featherless-ai/simple-jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
-{"finalist": false, "repo": "Rizzo-AI-Academy/rizzo-flow", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "strands-agents/evals", "sources": ["search:llm evaluation framework language:python", "search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "braintrustdata/autoevals", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "tobilg/ai-observer", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "langchain-ai/openevals", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": false, "repo": "open-telemetry/semantic-conventions", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": false, "repo": "Rizzo-AI-Academy/rizzo-flow", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "METR/hawk", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "shitianfang/jev-use", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "featherless-ai/simple-jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "langchain-ai/openevals", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "supercorp-ai/supercov", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "vals-ai/valkyrie", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "ChenJiangxi/BaziQA", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "droidrun/mobile-jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "milind-soni/tiptour-macos", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "hud-evals/hud-python", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "Yinsongxu/LLM2Jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "droidrun/mobile-jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "modelcontextprotocol/conformance", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "githubnext/localjev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "Yinsongxu/LLM2Jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "Knowledgator/GLiClass", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
-{"finalist": false, "repo": "samuelfaj/distill", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "tobilg/ai-observer", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "microsoft/SkillLens", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "openlayer-ai/jevals", "sources": ["search:topic:llm-evaluation language:python", "search:llm evals language:python", "awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "rokbenko/roboglot", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "samuelfaj/distill", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "traccia-ai/traccia-py", "sources": ["search:llm evaluation framework language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "vishwanathakuthota/openvals", "sources": ["search:llm evaluation framework language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "agentrebench/AgentRE-Bench", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "coldteadotai/abide", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
-{"finalist": false, "repo": "devagrawal09/jev-review", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "githubnext/localjev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "ipenywis/laya-ultrafast", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "microsoft/thinkingbox", "sources": ["search:llm evaluation framework language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "Zefan-Cai/Open-Jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
-{"finalist": false, "repo": "acodercat/cave-agent", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "EverMind-AI/SkillCorpus", "sources": ["search:topic:llm-evaluation language:python", "search:agent evaluation benchmark language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "superagents-lab/jev-search", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
-{"finalist": false, "repo": "wy-coliney/jev-browser-use", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "devagrawal09/jev-review", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "facebookresearch/meta-agents-research-environments", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "EverMind-AI/SkillCorpus", "sources": ["search:topic:llm-evaluation language:python", "search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "jwuthri-cloud/Tracely-ai", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "Jwuthri/Tracely-ai", "sources": ["search:topic:llm-evaluation language:python", "search:llm evals language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "superagents-lab/jev-search", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "Zefan-Cai/Open-Jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "zenml-io/kitaru", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "BillionsBobby/JevRouter", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "agentrebench/AgentRE-Bench", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "FBddcz/embodied-jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "whichmen/dxl-commerce-agent", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "wandb/weave", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
+{"finalist": false, "repo": "wy-coliney/jev-browser-use", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "open-telemetry/opentelemetry-python-genai", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "AI45Lab/OpenART", "sources": ["search:topic:llm-evaluation language:python", "search:agent evaluation benchmark language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "BillionsBobby/JevRouter", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "NocodeMrLi/mini-program-engineering-skill-suite", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "OmniJev/PlayJev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
-{"finalist": false, "repo": "gensecaihq/Wazuh-Autopilot", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "wandb/weave", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "RomanSlack/jev-drone", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "RouteWorks/RouterArena", "sources": ["search:llm evaluation framework language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "vinnylarouge/jevlike", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "openai/openai-guardrails-python", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "superlinear-ai/raglite", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "gensecaihq/Wazuh-Autopilot", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "vinnylarouge/jevlike", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
+{"finalist": false, "repo": "acodercat/cave-agent", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "UiPath/coder_eval", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "Blackwellboy/model-serving-minefield", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "OpenBMB/UltraEval-Audio", "sources": ["search:llm evaluation framework language:python", "search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "whitecircle/rise", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "JudgmentLabs/judgeval", "sources": ["search:topic:llm-evaluation language:python", "search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "meridianlabs-ai/inspect_scout", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "rhesis-ai/rhesis", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "Blackwellboy/model-serving-minefield", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "ChetasLua/jevmeter", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "mintesnot-teshome/llm-verify", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "MrZoyo/deslop-GPT", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "alem-world/alem-env", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "BichengWang/ai-decision-system", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "daseinlabs/open-jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "ianarawjo/evalstats", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "evaleval/every_eval_ever", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "genlab-1c/prism", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "Heman10x-NGU/Verdict-open-jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "kingdee/lingee-bench", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "MemTensor/HaluMem", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "Prism-Shadow/GDPevo", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "typesafe-ai/system-one-adapter-python", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "virajbhartiya/laya-vs-jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
-{"finalist": false, "repo": "agentevals-dev/agentevals", "sources": ["search:llm evaluation framework language:python", "search:llm evals language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "daseinlabs/open-jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "SalesforceAIResearch/MCP-Universe", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "UKGovernmentBEIS/hibayes", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "ZJU-REAL/ageval", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "MemTensor/HaluMem", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "NanmiCoder/jev-arena", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "openroboto-ai/jev-robot-control", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "ritikraj7/cpu-centric-agentic-ai", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "agentevals-dev/agentevals", "sources": ["search:llm evaluation framework language:python", "search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "Aleph-Alpha-Research/eval-framework", "sources": ["search:llm evaluation framework language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "Multi-Agent-LLMs/mallm", "sources": ["search:llm evaluation framework language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "NuGuardAI/nuguard", "sources": ["search:llm evaluation framework language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "PyModel/jev-judge-mcp", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "ahmedEid1/lumen", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "ernie-research/DCore", "sources": ["search:llm evaluation framework language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "Heman10x-NGU/Verdict-open-jev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "iapp-technology/openthai-systemone", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "mmastrac/djev", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "PhiloLabs/agentic-vbench", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
@@ -234,9 +233,9 @@
 {"finalist": false, "repo": "adamentwistle/fable-skills", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "amazon-science/SWE-PolyBench", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "DeepTempo/socbench", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "ernie-research/DCore", "sources": ["search:llm evaluation framework language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "evalaiqa/Eval-ai-library", "sources": ["search:llm evaluation framework language:python", "search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "harish-gaggar/mcp-server-gateway", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "IBM/vakra", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "KhanCold/merchantbench", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "llm-d/llm-d-benchmark", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "microsoft/a11y-llm-eval", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
@@ -250,11 +249,11 @@
 {"finalist": false, "repo": "cxcscmu/SkillLearnBench", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "Dimweaker/jev-libero", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "Hyr1sky/TheGrandQuiz", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "IBM/vakra", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "jolie-z/Auto-JobHunter", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "lykycy123/RoboJEV", "sources": ["awesome:OmniJev/awesome-jev-gallery"], "week": "2026-W49"}
 {"finalist": false, "repo": "OpenMOSS/SWE-bench-Science", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "OS-Copilot/ScienceBoard", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "pipelinelabai/paperbench-expanded", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "StartLuxLabs/DecisionPivot", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "superwesleyhys-ux/factcircuit", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "Towow-ai/Flowness", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
@@ -267,6 +266,7 @@
 {"finalist": false, "repo": "kling01/human-value-allocation", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "liguozheng-ac/J-gamelqa", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "microsoft/eureka-ml-insights", "sources": ["search:llm evaluation framework language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "pipelinelabai/paperbench-expanded", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "Simreal-AI/Simreal-MLBench", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "To3akaRin/VLMForge", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "wanqili857-byte/fictionforge", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
@@ -282,9 +282,9 @@
 {"finalist": false, "repo": "HealthRex/PhysicianBench", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "LessieAI/people-search-bench", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "eval-sys/mcpmark", "sources": ["search:agent evaluation benchmark language:python", "awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "TIGER-AI-Lab/RewardHarness", "sources": ["search:topic:llm-evaluation language:python", "search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "pensarai/argus-validation-benchmarks", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "thiientv/godmode", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "TIGER-AI-Lab/RewardHarness", "sources": ["search:topic:llm-evaluation language:python", "search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "weavebench/WeaveBench", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "minghinmatthewlam/openbench", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "agentscope-ai/PawBench", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
@@ -295,20 +295,20 @@
 {"finalist": false, "repo": "OpenDCAI/One-Eval", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "traceloop/hub", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
 {"finalist": false, "repo": "traceloop/openllmetry-js", "sources": ["awesome:anhermon/awesome-agent-observability"], "week": "2026-W49"}
-{"finalist": false, "repo": "ai-twinkle/Eval", "sources": ["search:llm evaluation framework language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "InternScience/ResearchHarness", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "SAP/agent-quality-inspect", "sources": ["search:llm evaluation framework language:python", "search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "OSU-NLP-Group/Mind2Web-2", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "ai-twinkle/Eval", "sources": ["search:llm evaluation framework language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "ApodexAI/AgentHarness", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "CarlWangChina/QwenFeat-Vocal-Score", "sources": ["search:llm evaluation framework language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "InternScience/SciEvalKit", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "kingofspace0wzz/agentsocialbench", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "LeoYeAI/myclaw-bench", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "SantanderAI/mech-gov-framework", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
-{"finalist": false, "repo": "sleeepeer/PIArena", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "solis-team/XRepoTest", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "relari-ai/continuous-eval", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "alibaba-multimodal-industrial-ai/IndustryBench", "sources": ["search:topic:llm-evaluation language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "autolabhq/autolab", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "cimeister/tokenizer-intrinsic-evals", "sources": ["search:llm evals language:python"], "week": "2026-W49"}
 {"finalist": false, "repo": "MiroMindAI/MiroEval", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
+{"finalist": false, "repo": "sleeepeer/PIArena", "sources": ["search:agent evaluation benchmark language:python"], "week": "2026-W49"}
